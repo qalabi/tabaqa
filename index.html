@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>طبقة — أخبار الويب ٣ بمصادرها</title>
+<meta name="description" content="طبقة: صفحة أخبار عن الويب ٣ — عنوان وخبر قصير ولينك للمصدر الأصلي وتاريخ ظاهر لكل خبر. بلا توصيات وبلا أسعار متوقعة. عربي وإنجليزي.">
+<meta name="theme-color" content="#FBFAF7">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='6' y='7' width='28' height='7' rx='3.5' fill='%233B4FE0'/%3E%3Crect x='10' y='17' width='20' height='7' rx='3.5' fill='%233B4FE0' opacity='.72'/%3E%3Crect x='14' y='27' width='12' height='7' rx='3.5' fill='%230EA5A5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FBFAF7;
+    --card:#FFFFFF;
+    --ink:#101627;
+    --ink-2:#3A4457;
+    --muted:#6B7488;
+    --line:#E6E2D8;
+    --line-2:#EFECE4;
+    --accent:#3B4FE0;
+    --accent-2:#0EA5A5;
+    --wash:radial-gradient(1100px 420px at 88% -10%, rgba(59,79,224,.10), transparent 62%), radial-gradient(900px 380px at 4% 0%, rgba(14,165,165,.10), transparent 60%);
+    --radius:18px;
+    --shadow:0 1px 2px rgba(16,22,39,.04), 0 14px 34px -22px rgba(16,22,39,.35);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:'IBM Plex Sans Arabic', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    font-size:15px; line-height:1.75;
+  }
+  a{color:inherit}
+  .wrap{max-width:1120px; margin:0 auto; padding:0 24px}
+
+  /* ---------- header ---------- */
+  .top{position:sticky; top:0; z-index:20; background:rgba(251,250,247,.86); backdrop-filter:blur(10px); border-bottom:1px solid var(--line-2)}
+  .top-in{display:flex; align-items:center; gap:14px; height:72px}
+  .brand{display:flex; align-items:center; gap:10px; text-decoration:none}
+  .brand svg{display:block; width:34px; height:34px; flex:0 0 auto}
+  .brand-txt{display:flex; flex-direction:column; line-height:1.05}
+  .brand-ar{font-size:20px; font-weight:700; letter-spacing:-.2px}
+  .brand-la{font-size:10.5px; font-weight:600; letter-spacing:2.6px; color:var(--muted); text-transform:uppercase; margin-top:3px}
+  .top nav{display:flex; gap:22px; margin-inline-start:auto; font-size:14px; color:var(--ink-2)}
+  .top nav a{text-decoration:none; padding-bottom:2px; border-bottom:1px solid transparent}
+  .top nav a:hover{border-bottom-color:var(--accent); color:var(--accent)}
+  .lang{
+    margin-inline-start:8px; border:1px solid var(--line); background:#fff; color:var(--ink);
+    border-radius:999px; padding:8px 16px; font:inherit; font-size:13px; font-weight:600; cursor:pointer;
+    transition:border-color .15s, color .15s, transform .15s;
+  }
+  .lang:hover{border-color:var(--accent); color:var(--accent)}
+  .lang:active{transform:translateY(1px)}
+
+  /* ---------- hero ---------- */
+  .hero{background:var(--wash); padding:64px 0 34px; border-bottom:1px solid var(--line-2)}
+  .kicker{
+    display:inline-flex; align-items:center; gap:8px; font-size:12.5px; font-weight:600; letter-spacing:.4px;
+    color:var(--accent); background:rgba(59,79,224,.08); border:1px solid rgba(59,79,224,.16);
+    padding:6px 14px; border-radius:999px; margin-bottom:20px;
+  }
+  .kicker .dot{width:6px; height:6px; border-radius:50%; background:var(--accent-2)}
+  h1{font-size:52px; line-height:1.12; font-weight:700; letter-spacing:-1px; margin:0 0 18px; max-width:20ch}
+  h1 span{color:var(--accent)}
+  .lede{font-size:17px; line-height:1.8; color:var(--ink-2); max-width:62ch; margin:0 0 26px}
+  .meta{display:flex; flex-wrap:wrap; gap:10px 22px; font-size:13px; color:var(--muted)}
+  .meta b{color:var(--ink); font-weight:600}
+
+  /* ---------- filters ---------- */
+  .filters{display:flex; gap:10px; flex-wrap:wrap; padding:26px 0 8px}
+  .chip{
+    border:1px solid var(--line); background:#fff; color:var(--ink-2); font:inherit; font-size:13.5px;
+    padding:8px 16px; border-radius:999px; cursor:pointer; transition:.15s;
+  }
+  .chip:hover{border-color:#C9CEDA}
+  .chip[aria-pressed="true"]{background:var(--ink); border-color:var(--ink); color:#fff}
+
+  /* ---------- cards ---------- */
+  .grid{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:20px; padding:22px 0 10px}
+  article.card{
+    background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+    padding:26px 26px 22px; box-shadow:var(--shadow); display:flex; flex-direction:column;
+  }
+  .card-top{display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:14px}
+  .tag{
+    font-size:11.5px; font-weight:600; letter-spacing:.3px; color:var(--accent);
+    background:rgba(59,79,224,.08); border-radius:999px; padding:4px 11px;
+  }
+  .tag[data-t="bitcoin"]{color:#B26A00; background:rgba(178,106,0,.10)}
+  .tag[data-t="solana"]{color:#7A3FD1; background:rgba(122,63,209,.10)}
+  .tag[data-t="regulation"]{color:#0B7A6B; background:rgba(11,122,107,.10)}
+  .tag[data-t="privacy"]{color:#B0345F; background:rgba(176,52,95,.10)}
+  .date{font-size:12.5px; color:var(--muted); margin-inline-start:auto; font-variant-numeric:tabular-nums}
+  h3{font-size:30px; line-height:1.3; font-weight:600; letter-spacing:-.4px; margin:0 0 12px}
+  .card p{margin:0 0 18px; color:var(--ink-2); font-size:15px; line-height:1.85}
+  .src{
+    margin-top:auto; display:inline-flex; align-items:center; gap:7px; font-size:13.5px; font-weight:600;
+    color:var(--accent); text-decoration:none; align-self:flex-start; padding-bottom:2px; border-bottom:1px solid rgba(59,79,224,.28)
+  }
+  .src:hover{border-bottom-color:var(--accent)}
+  .src .arrow{font-size:14px; line-height:1}
+
+  /* ---------- sections ---------- */
+  section.block{padding:56px 0}
+  .block h2{font-size:40px; line-height:1.2; font-weight:700; letter-spacing:-.8px; margin:0 0 14px}
+  .block .sub{color:var(--ink-2); max-width:66ch; margin:0 0 26px}
+  .rules{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:16px}
+  .rule{background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px 22px}
+  .rule .n{font-size:12px; font-weight:700; letter-spacing:1px; color:var(--accent-2); margin-bottom:8px}
+  .rule strong{display:block; font-size:15px; font-weight:600; margin-bottom:4px}
+  .rule span{font-size:14px; color:var(--muted); line-height:1.7}
+
+  .news-panel{
+    background:linear-gradient(160deg, #101627, #1B2540); color:#F3F4F8; border-radius:22px;
+    padding:40px; display:grid; grid-template-columns:1.1fr .9fr; gap:32px; align-items:center;
+  }
+  .news-panel h2{color:#fff; margin:0 0 10px}
+  .news-panel p{color:#B9C0D2; margin:0; font-size:15px}
+  .news-form{display:flex; gap:10px; flex-wrap:wrap}
+  .news-form input{
+    flex:1 1 200px; min-width:0; padding:13px 16px; border-radius:12px; border:1px solid #33405F;
+    background:#0C1220; color:#fff; font:inherit; font-size:14px;
+  }
+  .news-form input::placeholder{color:#7A85A0}
+  .news-form button{
+    padding:13px 22px; border-radius:12px; border:0; background:var(--accent); color:#fff;
+    font:inherit; font-size:14px; font-weight:600; cursor:pointer;
+  }
+  .news-form button:hover{background:#3143C8}
+  .news-note{margin-top:12px; font-size:13px; color:#8E99B4; min-height:20px}
+  .news-note.on{color:#7EE0D2}
+
+  /* ---------- footer ---------- */
+  footer{border-top:1px solid var(--line-2); padding:34px 0 46px; color:var(--muted); font-size:13px}
+  .foot-in{display:flex; gap:18px; align-items:flex-start; justify-content:space-between; flex-wrap:wrap}
+  .foot-brand{display:flex; align-items:center; gap:10px; color:var(--ink); font-weight:600; font-size:15px}
+  .foot-brand svg{width:26px; height:26px}
+  .foot-note{max-width:56ch; line-height:1.8}
+  .sources{margin-top:22px; padding-top:18px; border-top:1px solid var(--line-2); line-height:1.9; max-width:100%}
+
+  @media (max-width:900px){
+    .grid{grid-template-columns:1fr}
+    .rules{grid-template-columns:1fr}
+    .news-panel{grid-template-columns:1fr; padding:30px}
+    h1{font-size:40px}
+    .block h2{font-size:32px}
+    h3{font-size:26px}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 18px}
+    .top-in{height:64px; gap:10px}
+    .top nav{display:none}
+    h1{font-size:32px; letter-spacing:-.5px}
+    .lede{font-size:15px}
+    .block h2{font-size:26px}
+    h3{font-size:22px}
+    .hero{padding:40px 0 26px}
+    section.block{padding:40px 0}
+    article.card{padding:20px}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#3B4FE0"/><stop offset="1" stop-color="#0EA5A5"/>
+          </linearGradient>
+        </defs>
+        <rect x="5" y="6.5" width="30" height="7.5" rx="3.75" fill="url(#lg)"/>
+        <rect x="9.5" y="17" width="21" height="7.5" rx="3.75" fill="url(#lg)" opacity=".72"/>
+        <rect x="14" y="27.5" width="12" height="7.5" rx="3.75" fill="url(#lg)" opacity=".45"/>
+      </svg>
+      <span class="brand-txt">
+        <span class="brand-ar" data-ar="طبقة" data-en="Tabaqa">طبقة</span>
+        <span class="brand-la" data-ar="TABAQA" data-en="طبقة">TABAQA</span>
+      </span>
+    </a>
+    <nav>
+      <a href="#news" data-ar="آخر الأخبار" data-en="Latest news">آخر الأخبار</a>
+      <a href="#rules" data-ar="قواعد النشر" data-en="Editorial rules">قواعد النشر</a>
+      <a href="#letter" data-ar="النشرة" data-en="Newsletter">النشرة</a>
+    </nav>
+    <button class="lang" id="langBtn" type="button" aria-label="Switch language">English</button>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div class="kicker"><span class="dot"></span><span data-ar="أخبار الويب ٣ — بمصادرها" data-en="Web3 news — with sources">أخبار الويب ٣ — بمصادرها</span></div>
+      <h1 data-ar="الخبر قصير، والمصدر مفتوح، والتاريخ ظاهر." data-en="Short news, open sources, visible dates.">الخبر قصير، والمصدر مفتوح، والتاريخ ظاهر.</h1>
+      <p class="lede" data-ar="صفحة واحدة تجمع ما حدث في الويب ٣ خلال الأسبوع: عنوان، وملخص في ثلاثة إلى خمسة أسطر، ولينك يفتح الخبر في مصدره الأصلي. لا تسجيل، ولا توصيات، ولا أسعار متوقعة."
+         data-en="One page for what happened in Web3 this week: a headline, a three-to-five-line summary, and a link that opens the story at its original source. No sign-up, no recommendations, no price forecasts.">صفحة واحدة تجمع ما حدث في الويب ٣ خلال الأسبوع: عنوان، وملخص في ثلاثة إلى خمسة أسطر، ولينك يفتح الخبر في مصدره الأصلي. لا تسجيل، ولا توصيات، ولا أسعار متوقعة.</p>
+      <div class="meta">
+        <span><b id="count">13</b> <span data-ar="خبرًا" data-en="stories">خبرًا</span></span>
+        <span><span data-ar="آخر تحديث" data-en="Updated">آخر تحديث</span>: <b data-ar="١٦ ديسمبر ٢٠٢٦" data-en="16 December 2026">١٦ ديسمبر ٢٠٢٦</b></span>
+        <span data-ar="نافذة التغطية: ٩–١٦ ديسمبر ٢٠٢٦" data-en="Coverage window: 9–16 December 2026">نافذة التغطية: ٩–١٦ ديسمبر ٢٠٢٦</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="filters" id="filters" role="group" aria-label="Filters"></div>
+    <div class="grid" id="news"></div>
+  </div>
+
+  <section class="block" id="rules">
+    <div class="wrap">
+      <h2 data-ar="قواعد الصفحة" data-en="Editorial rules">قواعد الصفحة</h2>
+      <p class="sub" data-ar="القواعد دي مش شعار، هي شرط النشر: أي خبر ما ينطبقش عليه الشرط ما ينشرش."
+         data-en="These rules are not a slogan; they are the condition for publishing. A story that breaks them does not go up.">القواعد دي مش شعار، هي شرط النشر: أي خبر ما ينطبقش عليه الشرط ما ينشرش.</p>
+      <div class="rules">
+        <div class="rule">
+          <div class="n">01</div>
+          <strong data-ar="مفيش توصية" data-en="No recommendations">مفيش توصية</strong>
+          <span data-ar="لا شراء ولا بيع ولا «فرصة». الصفحة تنقل ما حدث، والقرار قرار القارئ." data-en="No buy, no sell, no 'opportunity'. The page reports what happened; the decision stays with the reader.">لا شراء ولا بيع ولا «فرصة». الصفحة تنقل ما حدث، والقرار قرار القارئ.</span>
+        </div>
+        <div class="rule">
+          <div class="n">02</div>
+          <strong data-ar="مفيش أسعار متوقعة" data-en="No price forecasts">مفيش أسعار متوقعة</strong>
+          <span data-ar="لا توقعات أسعار، ولا ترويج لعملة أو منصة، ولا روابط إحالة." data-en="No price predictions, no promotion of a coin or a platform, no referral links.">لا توقعات أسعار، ولا ترويج لعملة أو منصة، ولا روابط إحالة.</span>
+        </div>
+        <div class="rule">
+          <div class="n">03</div>
+          <strong data-ar="كل خبر بمصدره" data-en="Every story sourced">كل خبر بمصدره</strong>
+          <span data-ar="لينك للأصل وتاريخ نشر ظاهر. لو المصدر ما افتحش أو التاريخ ما اتأكدش، الخبر ما ينشرش." data-en="A link to the original and a visible publication date. If the source does not open or the date cannot be confirmed, the story does not go up.">لينك للأصل وتاريخ نشر ظاهر. لو المصدر ما افتحش أو التاريخ ما اتأكدش، الخبر ما ينشرش.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="letter" style="padding-top:0">
+    <div class="wrap">
+      <div class="news-panel">
+        <div>
+          <h2 data-ar="نشرة طبقة" data-en="The Tabaqa newsletter">نشرة طبقة</h2>
+          <p data-ar="أسبوعيًا: الأخبار اللي فوق في رسالة واحدة، بنفس القواعد. الاشتراك لسه مش مفتوح."
+             data-en="Weekly: the stories above in one message, under the same rules. Subscriptions are not open yet.">أسبوعيًا: الأخبار اللي فوق في رسالة واحدة، بنفس القواعد. الاشتراك لسه مش مفتوح.</p>
+        </div>
+        <div>
+          <form class="news-form" id="newsForm" novalidate>
+            <input type="email" id="newsEmail" autocomplete="off" placeholder="بريدك الإلكتروني" aria-label="Email">
+            <button type="submit" data-ar="اشترك" data-en="Subscribe">اشترك</button>
+          </form>
+          <div class="news-note" id="newsNote" role="status"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-in">
+      <div class="foot-brand">
+        <svg viewBox="0 0 40 40" aria-hidden="true">
+          <rect x="5" y="6.5" width="30" height="7.5" rx="3.75" fill="#3B4FE0"/>
+          <rect x="9.5" y="17" width="21" height="7.5" rx="3.75" fill="#3B4FE0" opacity=".72"/>
+          <rect x="14" y="27.5" width="12" height="7.5" rx="3.75" fill="#0EA5A5" opacity=".9"/>
+        </svg>
+        <span data-ar="طبقة" data-en="Tabaqa">طبقة</span>
+      </div>
+      <div class="foot-note" data-ar="صفحة أخبار مستقلة عن الويب ٣. لا حساب، ولا تتبّع، ولا بيانات تواصل. المحتوى ملخص بكلماتنا ومصدره مفتوح في اللينك."
+           data-en="An independent Web3 news page. No account, no tracking, no contact details. Summaries are in our own words, and every source is open at its link.">صفحة أخبار مستقلة عن الويب ٣. لا حساب، ولا تتبّع، ولا بيانات تواصل. المحتوى ملخص بكلماتنا ومصدره مفتوح في اللينك.</div>
+    </div>
+    <div class="sources">
+      <span data-ar="مصادر هذه الدفعة:" data-en="Sources in this edition:">مصادر هذه الدفعة:</span>
+      CoinDesk · The Block · Cointelegraph · Bitcoin Optech · Reuters · Banca d'Italia · Solana Foundation · The Defiant · crypto.news · ICBA
+    </div>
+  </div>
+</footer>
+
+<script>
+const TAGS = {
+  ethereum:   {ar:"إيثيريوم",   en:"Ethereum"},
+  bitcoin:    {ar:"بيتكوين",    en:"Bitcoin"},
+  solana:     {ar:"سولانا",     en:"Solana"},
+  regulation: {ar:"تنظيم",      en:"Regulation"},
+  privacy:    {ar:"خصوصية",     en:"Privacy"}
+};
+
+const ITEMS = [
+  {
+    tag:"ethereum", dAr:"١٥ ديسمبر ٢٠٢٦", dEn:"15 Dec 2026",
+    source:"crypto.news",
+    url:"https://crypto.news/ethereum-glamsterdam-upgrade-hoodi-testnet/",
+    tAr:"«Glamsterdam» تصل إلى آخر شبكة اختبار قبل الشبكة الرئيسية",
+    tEn:"Glamsterdam reaches its last testnet before mainnet",
+    bAr:"شغّلت إيثيريوم ترقية Glamsterdam على شبكة الاختبار Hoodi في ١٥ ديسمبر، وهي آخر شبكة عامة تستقبل الترقية قبل الشبكة الرئيسية. سقف غاز الكتلة يرتفع عند التفعيل إلى ٢٠٠ مليون، بما يطابق Sepolia. الترقية تأخرت نحو سبعة أسابيع بسبب مراجعة تغيير في تسعير الغاز (EIP-8037)، وأبقى المطوّرون المواصفات كما هي. هدف التفعيل على الشبكة الرئيسية ٢٦ يناير ٢٠٢٧، مشروطًا بنجاح اختبار Hoodi وإصدارات عملاء متوافقة.",
+    bEn:"Ethereum activated the Glamsterdam upgrade on the Hoodi testnet on Dec 15, the last public network to receive it before mainnet. The block gas limit rises to 200 million at activation, matching Sepolia. The rollout slipped about seven weeks while developers reviewed a gas-pricing change (EIP-8037); they kept the specifications unchanged. The mainnet target is Jan 26, 2027, conditional on Hoodi testing and compatible client releases."
+  },
+  {
+    tag:"ethereum", dAr:"١٠ ديسمبر ٢٠٢٦", dEn:"10 Dec 2026",
+    source:"The Block",
+    url:"https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
+    tAr:"إيثيريوم تحذف ترقيات غير ضرورية لصالح إجماع مقاوم للحوسبة الكمومية",
+    tEn:"Ethereum drops non-critical upgrades to race toward quantum-safe consensus",
+    bAr:"اتفق مطوّرو إيثيريوم الأساسيون على إزالة الترقيات غير الحرجة من ترقية Hegotá لتسريع الطريق إلى إجماع آمن ضد الحوسبة الكمومية. جاء ذلك بعد قول فيتاليك بوتيرين إن التشفير الذي يعتمد عليه مدققو الشبكة «لم يعد آمنًا بشكل مريح». التغيير يخص خطة ٢٠٢٧، ويأتي وسط نقاش أوسع داخل المشروع حول مخاطر تشفيرية ومخاطر مرتبطة بالذكاء الاصطناعي.",
+    bEn:"Ethereum core developers agreed to remove non-critical upgrades from the Hegotá fork to move faster toward post-quantum-safe consensus. It followed Vitalik Buterin saying the cryptography behind Ethereum's validators is 'no longer comfortably safe'. The change belongs to the 2027 plan and lands amid a wider debate in the project about cryptographic and AI-related risk."
+  },
+  {
+    tag:"solana", dAr:"١٤ ديسمبر ٢٠٢٦", dEn:"14 Dec 2026",
+    source:"Solana Foundation",
+    url:"https://solana.com/news/post-quantum-update-december-14",
+    tAr:"سولانا: خطة لتأمين الأصول ضد الحوسبة الكمومية قبل ٣١ مارس ٢٠٢٧",
+    tEn:"Solana: a plan to secure assets against quantum computing by 31 March 2027",
+    bAr:"قالت مؤسسة سولانا إن العمل جارٍ على تأمين الأصول على الشبكة الرئيسية ضد الحوسبة الكمومية بحلول ٣١ مارس ٢٠٢٧. Anza تشغّل مجموعة نماذج أولية على Agave كل توقيعاتها بعد-كمومية وتستمر عند ١٨ ألف معاملة في الثانية. Squads لديها تنفيذ توقيع Falcon-512 يعمل على الشبكة الرئيسية، وML-DSA موجود حاليًا في شبكة التطوير.",
+    bEn:"The Solana Foundation said work is under way to secure assets on mainnet against quantum computing by March 31, 2027. Anza is running a prototype cluster on Agave where every signature is post-quantum, sustaining 18k TPS. Squads has a working Falcon-512 signing implementation on mainnet, and ML-DSA is currently on devnet."
+  },
+  {
+    tag:"solana", dAr:"١٦ ديسمبر ٢٠٢٦", dEn:"16 Dec 2026",
+    source:"The Defiant",
+    url:"https://thedefiant.io/news/blockchains/anza-tests-solana-s-post-quantum-transaction-limits",
+    tAr:"تجارب أنزا: التوقيعات الأكبر تترك مساحة أقل للمعاملات",
+    tEn:"Anza tests: larger signatures leave less room for transactions",
+    bAr:"أظهرت تجربتان أوليتان أن التوقيعات بعد-الكمومية الأكبر حجمًا تترك مساحة أقل للمعاملات داخل الكتلة على سولانا، بحسب The Defiant. الاختبارات جزء من استهداف المطوّرين تأمين الأصول على الشبكة الرئيسية في مارس ٢٠٢٧.",
+    bEn:"Two prototype runs showed that larger post-quantum signatures leave less room for transactions per block on Solana, The Defiant reported. The tests are part of the developers' target of securing assets on mainnet by March 2027."
+  },
+  {
+    tag:"solana", dAr:"٩ ديسمبر ٢٠٢٦", dEn:"9 Dec 2026",
+    source:"The Defiant",
+    url:"https://thedefiant.io/news/blockchains/anza-says-solana-s-third-rent-cut-is-live-on-mainnet",
+    tAr:"سولانا: التخفيض الثالث لإيجار حساب التوكن فعّال على الشبكة الرئيسية",
+    tEn:"Solana's third rent cut for token accounts is live on mainnet",
+    bAr:"أعلنت Anza أن التخفيض الثالث لإيجار فتح حساب توكن على سولانا صار فعّالًا على الشبكة الرئيسية. بالأرقام التي أعلنتها، الوديعة القابلة للاسترداد صارت أقل من النصف تقريبًا مما كانت. هناك تخفيضان آخران مخططان.",
+    bEn:"Anza said Solana's third rent cut for opening a token account is live on mainnet. By the figures it reported, the refundable deposit is now nearly half what it was. Two more cuts are planned."
+  },
+  {
+    tag:"bitcoin", dAr:"١١ ديسمبر ٢٠٢٦", dEn:"11 Dec 2026",
+    source:"Bitcoin Optech",
+    url:"https://bitcoinops.org/en/newsletters/2026/12/11/",
+    tAr:"بيتكوين: تصميم مقترح لترقية التشفير، ومخاوف من نقاط ضعف في رياضيات مستخدمة",
+    tEn:"Bitcoin: a proposed cryptography upgrade, and warnings about weaknesses in widely used maths",
+    bAr:"حملت نشرة Bitcoin Optech الأسبوعية تصميمًا مقترحًا لترقية تشفير بيتكوين من مجموعة عشرة مطوّرين يعتزمون إعداد مسودات BIP مع كود. النشرة ذكرت أن Anthropic وOpenAI قالتا إن باحثيهما وجدوا، أثناء اختبار نماذج غير منشورة، نقاط ضعف في رياضيات تشفير مستخدمة على نطاق واسع، دون نشر التفاصيل ودون وصفها كتهديد فوري للعامة. النشرة ربطت ذلك بأولوية التوقيعات بعد-الكمومية عند المطوّرين.",
+    bEn:"Bitcoin Optech's weekly newsletter carried a proposed design for a Bitcoin cryptography upgrade from a group of ten developers who intend to produce draft BIPs with code. It reported that Anthropic and OpenAI said their researchers found weaknesses in widely used cryptography mathematics while testing unreleased models, without publishing details or calling them an immediate public threat. Optech tied this to developers prioritising post-quantum signatures."
+  },
+  {
+    tag:"bitcoin", dAr:"١٤ ديسمبر ٢٠٢٦", dEn:"14 Dec 2026",
+    source:"Crypto Times",
+    url:"https://www.cryptotimes.io/2026/12/14/bitcoin-developer-proposes-golditree-soft-fork-to-harden-cryptography/",
+    tAr:"مقترح Golditree: مسار soft fork لتقوية أساس بيتكوين التشفيري",
+    tEn:"Golditree: a soft-fork path to harden Bitcoin's cryptographic base",
+    bAr:"قدّم مهندس بروتوكول بيتكوين مكسيم أورلوفسكي مقترح soft fork باسم Golditree إلى قائمة بيتكوين البريدية للتطوير. المقترح يضيف صيغة مخرجات SegWit v2 تعتمد على تعهدات هاش وتوقيعات Decaf448، مع إبقاء أنواع العناوين الحالية اختيارية وقابلة للصرف. يضم ستة مسودات BIP جديدة إلى جانب BIP-54 المنشور سابقًا، ويستهدف تقوية الأساس التشفيري دون إجبار المستخدمين على الانتقال.",
+    bEn:"Bitcoin protocol engineer Maxim Orlovsky submitted a modular soft-fork proposal called Golditree to the Bitcoin Development Mailing List. It adds a SegWit v2 output format built on hash commitments and Decaf448 signatures, while existing address types stay optional and spendable. The proposal bundles six new draft BIPs alongside the previously published BIP-54, aiming to strengthen the cryptographic base without forcing users to move."
+  },
+  {
+    tag:"regulation", dAr:"١٤ ديسمبر ٢٠٢٦", dEn:"14 Dec 2026",
+    source:"CoinDesk",
+    url:"https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
+    tAr:"أمريكا تفتح باب تراخيص مُصدري العملات المستقرة قبل موعد ١٨ يناير",
+    tEn:"US opens the stablecoin licensing window ahead of the 18 January deadline",
+    bAr:"فتح مكتب مراقب العملة الأمريكي (OCC) باب تقديم طلبات الترخيص لمُصدري العملات المستقرة، ودعا المُصدّرين الحاليين إلى طلب استثناءات «في أسرع وقت». الموعد النهائي ١٨ يناير، وهو التاريخ الذي يصبح فيه قانون GENIUS ساريًا بالكامل. الاستثناءات تمنح تغطية مؤقتة وتنتهي عند الموافقة على الطلب أو بعد ثلاثة أشهر من رفضه أو إعادته. وقال رئيس المكتب جوناثان جولد إن المكتب «مفتوح للعمل» مع المُصدّرين المرخّصين.",
+    bEn:"The U.S. Office of the Comptroller of the Currency opened its stablecoin licensing window and urged existing issuers to seek waivers 'as soon as possible'. The deadline is 18 January, when the GENIUS Act becomes fully effective. Waivers give temporary cover and expire when an application is approved, or three months after it is rejected or returned. Comptroller Jonathan Gould said the office is 'open for business' for permitted payment stablecoin issuers."
+  },
+  {
+    tag:"regulation", dAr:"١١ ديسمبر ٢٠٢٦", dEn:"11 Dec 2026",
+    source:"Cointelegraph",
+    url:"https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities",
+    tAr:"قاضٍ في واشنطن: خدمة staking في Coinbase ليست ورقة مالية",
+    tEn:"A Washington judge rules Coinbase's staking service is not a security",
+    bAr:"قضى قاضٍ إداري في ولاية واشنطن بأن خدمة staking في Coinbase لا تُعدّ طرحًا لأوراق مالية تحت قانون الولاية، وألغى غرامة مقترحة بقيمة ٤ ملايين دولار وأمرًا بوقف النشاط وطلب تكاليف تحقيق. القضية تعود إلى يونيو ٢٠٢٣، والحكم ليس نهائيًا: لكل طرف ٢٠ يومًا لطلب مراجعة من مدير الدائرة. القاضي استند إلى موقف هيئة الأوراق المالية الأمريكية من staking في ٢٠٢٥ و٢٠٢٦.",
+    bEn:"A Washington state administrative law judge ruled that Coinbase's staking service is not a securities offering under state law, and set aside a proposed $4 million fine, a cease-and-desist order and a request for investigative costs. The case dates to June 2023, and the ruling is not final: either side has 20 days to petition the agency director for review. The judge cited the SEC's 2025 and 2026 positions on protocol staking."
+  },
+  {
+    tag:"regulation", dAr:"٩ ديسمبر ٢٠٢٦", dEn:"9 Dec 2026",
+    source:"ICBA",
+    url:"https://www.icba.org/w/sec-issues-new-proposals-on-broker-dealer-requirements-for-crypto-assets",
+    tAr:"SEC تقترح قواعد لحفظ الأصول الرقمية عند الوسطاء الماليين",
+    tEn:"SEC proposes custody rules for crypto assets at broker-dealers",
+    bAr:"اقترحت هيئة الأوراق المالية الأمريكية تعديلات وقاعدة جديدة بشأن مسؤولية الوسطاء عن الأصول الرقمية: تحديث قواعد رأس المال الصافي وحماية العملاء والدفاتر والسجلات، وإنشاء قاعدة حماية عملاء خاصة بالأصول الرقمية غير الورقية. رئيس الهيئة بول أتكينز قال إن المقترح يضع معايير موضوعية لخصم ٢٠٪ على الأصول الرقمية القابلة للتداول و٢٪ على العملات المستقرة المتوافقة مع قانون GENIUS.",
+    bEn:"The SEC proposed amendments and a new rule on broker-dealer responsibility for crypto assets: updating net capital, customer protection, books and records rules, and creating a customer protection rule for non-security crypto assets. Chair Paul Atkins said the proposal sets objective criteria for a 20% haircut on readily marketable digital assets and a 2% haircut for stablecoins that comply with the GENIUS Act."
+  },
+  {
+    tag:"regulation", dAr:"١٠ ديسمبر ٢٠٢٦", dEn:"10 Dec 2026",
+    source:"Reuters",
+    url:"https://live.euronext.com/en/financial-news/eu-proposes-ban-crypto-exchange-kucoin-russia-sanctions-package-document-shows",
+    tAr:"الاتحاد الأوروبي يقترح حظر معاملات على KuCoin في حزمة عقوبات روسيا",
+    tEn:"The EU proposes a transaction ban on KuCoin in its Russia sanctions package",
+    bAr:"اقترحت المفوضية الأوروبية حظر معاملات على منصة KuCoin ضمن حزمة عقوبات جديدة على روسيا لا تزال الدول الأعضاء تتفاوض عليها، بحسب وثيقة اطلعت عليها رويترز. القائمة تضم ١٦ بنكًا وشركة مدفوعات وعملات رقمية من روسيا وبريطانيا وفيتنام وكندا وآسيا الوسطى، وتقول المفوضية إنها «تعطّل العقوبات بشكل كبير». KuCoin نفت الاتهام ووصفت الإجراء المقترح بأنه «لا أساس له وغير عادل».",
+    bEn:"The European Commission proposed a transaction ban on KuCoin in a new Russia sanctions package still being negotiated by member states, according to a document seen by Reuters. The list covers 16 banks and payment and crypto firms from Russia, Britain, Vietnam, Canada and Central Asia that the Commission says have 'significantly frustrated' sanctions. KuCoin rejected the allegation and called the proposed measure 'unfounded and unfair'."
+  },
+  {
+    tag:"privacy", dAr:"١٥ ديسمبر ٢٠٢٦", dEn:"15 Dec 2026",
+    source:"The Block",
+    url:"https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300",
+    tAr:"Zama تتيح توكنات سرية على BNB Smart Chain قبل إطلاق ٢٠٢٧",
+    tEn:"Zama brings confidential tokens to BNB Smart Chain ahead of a 2027 launch",
+    bAr:"أطلق بروتوكول السرية Zama نسخة تجريبية على BNB Smart Chain تتيح للمطوّرين ومصدري الأصول بناء نسخ سرية من عملات المستقرة الموجودة، بأدوات Solidity نفسها المستخدمة على إيثيريوم. Zama تشفّر الأرصدة ومبالغ التحويل، بينما تبقى عناوين المحافظ وتوقيت المعاملات علنية. الإطلاق على الشبكة الرئيسية مخطّط في ٢٠٢٧، والتركيز الأول على مدفوعات العملات المستقرة وتدفقات الخزينة.",
+    bEn:"Zama launched on the BNB Smart Chain testnet, letting developers and asset issuers build confidential versions of existing stablecoins with the same Solidity tooling used on Ethereum. Zama encrypts balances and transfer amounts, while wallet addresses and transaction timing stay public. Mainnet is planned for 2027, starting with stablecoin payments and treasury flows."
+  },
+  {
+    tag:"privacy", dAr:"٩ ديسمبر ٢٠٢٦", dEn:"9 Dec 2026",
+    source:"Banca d'Italia",
+    url:"https://www.bancaditalia.it/media/notizia/confidential-interbank-transfers-with-zero-knowledge-proofs-and-selective-disclosure/",
+    tAr:"بنك إيطاليا يقترح نموذج سرية للتحويلات بين البنوك بإثباتات المعرفة الصفرية",
+    tEn:"Banca d'Italia proposes a confidentiality model for interbank transfers using zero-knowledge proofs",
+    bAr:"نشر بنك إيطاليا المركزي ورقة تقترح نموذجًا للسرية في التحويلات بين البنوك على دفاتر موزعة مصرّح بها، يعتمد على إثباتات المعرفة الصفرية وتمثيل مشفّر للأرصدة وبيانات مشفّرة. النموذج لا يستهدف إخفاء الهوية الكامل: المؤسسة المرسلة تبقى معروفة ومسؤولة عن التحويل، بينما تُخفى هوية المستلم والمبلغ عن غير المصرّح لهم، مع آلية إفصاح للجهات الرقابية. الورقة تصف مكوّنات تشفيرية عامة، لا نموذجًا أوليًا محددًا.",
+    bEn:"Banca d'Italia published a paper proposing a confidentiality model for interbank transfers on permissioned distributed ledgers, built on zero-knowledge proofs, an encrypted note-based representation of funds and encrypted payloads. It does not pursue full anonymity: the sending institution stays publicly identifiable and accountable, while the receiver's identity and the amount are hidden from unauthorised observers, with a disclosure mechanism for supervisors. The paper describes general building blocks, not a specific prototype."
+  }
+];
+
+let lang = 'ar';
+try { const s = localStorage.getItem('tabaqa-lang'); if (s === 'en' || s === 'ar') lang = s; } catch(e){}
+let filter = 'all';
+
+const $ = (s) => document.querySelector(s);
+const newsEl = $('#news');
+const filtersEl = $('#filters');
+
+function t(k){ return TAGS[k][lang]; }
+
+function renderFilters(){
+  const entries = [['all', lang==='ar' ? 'الكل' : 'All']].concat(Object.keys(TAGS).map(k => [k, t(k)]));
+  filtersEl.innerHTML = '';
+  entries.forEach(([k, label]) => {
+    const b = document.createElement('button');
+    b.className = 'chip';
+    b.type = 'button';
+    b.textContent = label;
+    b.setAttribute('aria-pressed', String(filter === k));
+    b.addEventListener('click', () => { filter = k; renderFilters(); renderNews(); });
+    filtersEl.appendChild(b);
+  });
+}
+
+function renderNews(){
+  newsEl.innerHTML = '';
+  ITEMS.filter(i => filter === 'all' || i.tag === filter).forEach(i => {
+    const a = document.createElement('article');
+    a.className = 'card';
+    a.innerHTML =
+      '<div class="card-top">' +
+        '<span class="tag" data-t="' + i.tag + '">' + t(i.tag) + '</span>' +
+        '<span class="date">' + (lang === 'ar' ? i.dAr : i.dEn) + '</span>' +
+      '</div>' +
+      '<h3>' + (lang === 'ar' ? i.tAr : i.tEn) + '</h3>' +
+      '<p>' + (lang === 'ar' ? i.bAr : i.bEn) + '</p>' +
+      '<a class="src" href="' + i.url + '" target="_blank" rel="noopener noreferrer">' +
+        (lang === 'ar' ? 'اقرأ في المصدر: ' : 'Read at source: ') + i.source +
+        ' <span class="arrow">\u2197</span></a>';
+    newsEl.appendChild(a);
+  });
+  $('#count').textContent = lang === 'ar' ? toAr(String(ITEMS.length)) : String(ITEMS.length);
+}
+
+function toAr(s){
+  return s.replace(/[0-9]/g, d => '٠١٢٣٤٥٦٧٨٩'[+d]);
+}
+
+function applyStatic(){
+  document.documentElement.lang = lang;
+  document.documentElement.dir = (lang === 'ar') ? 'rtl' : 'ltr';
+  document.querySelectorAll('[data-ar]').forEach(el => {
+    el.textContent = el.getAttribute('data-' + lang);
+  });
+  $('#langBtn').textContent = (lang === 'ar') ? 'English' : 'العربية';
+  const email = $('#newsEmail');
+  email.placeholder = (lang === 'ar') ? 'بريدك الإلكتروني' : 'Your email';
+  $('#newsNote').textContent = '';
+  $('#newsNote').classList.remove('on');
+}
+
+$('#langBtn').addEventListener('click', () => {
+  lang = (lang === 'ar') ? 'en' : 'ar';
+  try { localStorage.setItem('tabaqa-lang', lang); } catch(e){}
+  applyStatic(); renderFilters(); renderNews();
+});
+
+$('#newsForm').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const note = $('#newsNote');
+  note.textContent = (lang === 'ar')
+    ? 'النشرة لسه مش مفتوحة. مفيش إيميلات بتتجمع ومفيش رسايل بتتبعت دلوقتي.'
+    : 'The newsletter is not open yet. No emails are collected and nothing is sent for now.';
+  note.classList.add('on');
+});
+
+applyStatic();
+renderFilters();
+renderNews();
+</script>
+</body>
+</html>
