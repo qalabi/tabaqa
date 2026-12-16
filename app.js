@@ -67,6 +67,8 @@
       '<p>' + esc(body) + '</p>' +
       '<div class="card-foot">' + srcBadge(s) +
         '<span class="rt">' + readTime(body) + '</span>' +
+        '<button class="save" type="button" data-save="' + s.s + '" aria-pressed="' + (window.ACCT && window.ACCT.isSaved(s.s)) + '" aria-label="' + (ar() ? 'حفظ الخبر' : 'Save story') + '">' +
+        '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1Z"/></svg></button>' +
         '<button class="share" type="button" data-share="' + s.s + '" aria-label="' + (ar() ? 'نسخ لينك الخبر' : 'Copy link') + '">' +
         '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><path d="M12 3v12"/><path d="m7 8 5-5 5 5"/></svg>' +
         '</button></div></article>';
@@ -255,8 +257,11 @@
     el.textContent = ar() ? toArNum(n) + ' خبرًا' : n + ' stories';
   }
 
+  const ctx = () => ({ route, toast, getLang: () => lang });
   function route() {
-    const h = location.hash.replace(/^#\/?/, '');
+    const raw = location.hash.replace(/^#\/?/, '');
+    const qs = raw.indexOf('?') > -1 ? raw.slice(raw.indexOf('?') + 1) : '';
+    const h = raw.indexOf('?') > -1 ? raw.slice(0, raw.indexOf('?')) : raw;
     const parts = h.split('/').filter(Boolean);
     document.querySelectorAll('nav.main a').forEach((a) => a.removeAttribute('aria-current'));
     if (!parts.length) { setNav('home'); viewHome(); }
@@ -265,6 +270,10 @@
     else if (parts[0] === 'story' && parts[1]) { setNav('home'); viewStory(parts[1]); }
     else if (parts[0] === 'weekly') { setNav('weekly'); viewWeekly(); }
     else if (parts[0] === 'about') { setNav('about'); viewAbout(); }
+    else if (parts[0] === 'create') { setNav(''); window.AV.create(app, ctx()); }
+    else if (parts[0] === 'recover') { setNav(''); window.AV.recover(app, ctx()); }
+    else if (parts[0] === 'account') { setNav(''); window.AV.account(app, ctx()); }
+    else if (parts[0] === 'u' && parts[1]) { setNav(''); window.AV.profile(app, ctx(), parts[1], qs); }
     else { setNav('home'); viewHome(); }
     window.scrollTo(0, 0);
   }
@@ -281,6 +290,14 @@
   function wire() {
     app.querySelectorAll('[data-topic]').forEach((b) => {
       b.addEventListener('click', () => { topic = b.getAttribute('data-topic'); route(); });
+    });
+    app.querySelectorAll('[data-save]').forEach((b) => {
+      b.addEventListener('click', async () => {
+        if (!window.ACCT || !window.ACCT.isLoggedIn()) { location.hash = '#/create'; return; }
+        const on = await window.ACCT.toggleSave(b.getAttribute('data-save'));
+        b.setAttribute('aria-pressed', String(on));
+        toast(ar() ? (on ? 'اتحفظ في حسابك' : 'اتشال من المحفوظات') : (on ? 'Saved to your account' : 'Removed from saves'));
+      });
     });
     app.querySelectorAll('[data-share]').forEach((b) => {
       b.addEventListener('click', async () => {
@@ -367,5 +384,9 @@
   });
   window.addEventListener('hashchange', route);
 
+  const acctBtn = $('#acctBtn');
+  if (acctBtn) acctBtn.addEventListener('click', () => {
+    location.hash = (window.ACCT && window.ACCT.isLoggedIn()) ? '#/account' : '#/create';
+  });
   applyStatic(); applyTheme(); injectList(); route();
 })();
