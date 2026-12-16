@@ -26,6 +26,8 @@
 
   /* ---------------- create ---------------- */
   function create(app, ctx) {
+    if (draft && draft.step === 2) return renderWords(app, ctx);
+    if (draft && draft.step === 3) return renderConfirm(app, ctx);
     if (A().isLoggedIn()) {
       app.innerHTML = shell(ctx, T(ctx, 'انت داخل بالفعل', 'You are already signed in'),
         T(ctx, 'الحساب مفتوح في هذا التاب.', 'The account is open in this tab.'),
@@ -33,9 +35,6 @@
         '<div class="btnrow"><a class="cta" href="#/account">' + T(ctx, 'افتح حسابي', 'Open my account') + '</a></div></div>');
       return;
     }
-    if (draft && draft.step === 2) return renderWords(app, ctx);
-    if (draft && draft.step === 3) return renderConfirm(app, ctx);
-
     app.innerHTML = shell(ctx, T(ctx, 'حساب زي محفظة: مفيش إيميل، مفيش باسورد.', 'An account like a wallet: no email, no password.'),
       T(ctx, 'بنولّد المفاتيح في متصفحك، ونديك ١٢ كلمة. العنوان هو حسابك، ومحدش غيرك يقدر يدخل.',
         'Keys are generated in your browser and you get 12 words. The address is your account, and nobody but you can open it.'),
