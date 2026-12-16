@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>طبقة — أخبار الويب ٣ بمصادرها</title>
+  <link>https://qalabi.github.io/tabaqa/</link>
+  <atom:link href="https://qalabi.github.io/tabaqa/feed.xml" rel="self" type="application/rss+xml" />
+  <description>Web3 news with original sources and visible dates. No recommendations, no price forecasts.</description>
+  <language>ar</language>
+  <lastBuildDate>Wed, 16 Dec 2026 09:00:00 GMT</lastBuildDate>
+  <item>
+    <title>تجارب أنزا: التوقيعات الأكبر تترك مساحة أقل للمعاملات</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/anza-pq-limits</link>
+    <guid isPermaLink="false">tabaqa-anza-pq-limits</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 GMT</pubDate>
+    <category>solana</category>
+    <description>أظهرت تجربتان أوليتان أن التوقيعات بعد-الكمومية الأكبر حجمًا تترك مساحة أقل للمعاملات داخل الكتلة على سولانا، بحسب The Defiant. الاختبارات جزء من استهداف المطوّرين تأمين الأصول على الشبكة الرئيسية في مارس ٢٠٢٧. — المصدر: The Defiant (2026-12-16) https://thedefiant.io/news/blockchains/anza-tests-solana-s-post-quantum-transaction-limits</description>
+  </item>
+  <item>
+    <title>«Glamsterdam» تصل إلى آخر شبكة اختبار قبل الشبكة الرئيسية</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/glamsterdam-hoodi</link>
+    <guid isPermaLink="false">tabaqa-glamsterdam-hoodi</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
+    <category>ethereum</category>
+    <description>شغّلت إيثيريوم ترقية Glamsterdam على شبكة الاختبار Hoodi في ١٥ ديسمبر، وهي آخر شبكة عامة تستقبل الترقية قبل الشبكة الرئيسية. سقف غاز الكتلة يرتفع عند التفعيل إلى ٢٠٠ مليون، بما يطابق Sepolia. الترقية تأخرت نحو سبعة أسابيع بسبب مراجعة تغيير في تسعير الغاز (EIP-8037)، وأبقى المطوّرون المواصفات كما هي. هدف التفعيل على الشبكة الرئيسية ٢٦ يناير ٢٠٢٧، مشروطًا بنجاح اختبار Hoodi وإصدارات عملاء متوافقة. — المصدر: crypto.news (2026-12-15) https://crypto.news/ethereum-glamsterdam-upgrade-hoodi-testnet/</description>
+  </item>
+  <item>
+    <title>Zama تتيح توكنات سرية على BNB Smart Chain قبل إطلاق ٢٠٢٧</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/zama-bnb</link>
+    <guid isPermaLink="false">tabaqa-zama-bnb</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
+    <category>zk</category>
+    <description>أطلق بروتوكول السرية Zama نسخة تجريبية على BNB Smart Chain تتيح للمطوّرين ومصدري الأصول بناء نسخ سرية من عملات المستقرة الموجودة، بأدوات Solidity نفسها المستخدمة على إيثيريوم. Zama تشفّر الأرصدة ومبالغ التحويل، بينما تبقى عناوين المحافظ وتوقيت المعاملات علنية. الإطلاق على الشبكة الرئيسية مخطّط في ٢٠٢٧. — المصدر: The Block (2026-12-15) https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300</description>
+  </item>
+  <item>
+    <title>CertiK: خسائر الاختراقات تسجل رقمًا قياسيًا ٩٦٢. مليار دولار في ٢٠٢٦</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/certik-record</link>
+    <guid isPermaLink="false">tabaqa-certik-record</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
+    <category>security</category>
+    <description>قدّرت شركة الأمن CertiK إجمالي خسائر الاختراقات في قطاع العملات الرقمية خلال ٢٠٢٦ بنحو ٩.٦٢ مليار دولار، بزيادة ١٤٩٪ عن العام السابق، واستحوذ اختراق Binance على نحو ثلثي الرقم. قدّرت الشركة أن مجموعات كورية شمالية قد تكون مسؤولة عن نحو ٧ مليارات دولار، وأن اختراق المحافظ والمفاتيح الخاصة كلّف قريبًا من مليار. وحذّرت من هجمات مدعومة بالذكاء الاصطناعي ومن اختراق بنية تحتية لطرف ثالث. — المصدر: news.bitcoin.com (2026-12-15) https://news.bitcoin.com/security/crypto-hack-losses-hit-record-9-6-billion-2026-led-binance-heist-certik/</description>
+  </item>
+  <item>
+    <title>مقترح Golditree: مسار soft fork لتقوية أساس بيتكوين التشفيري</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/golditree</link>
+    <guid isPermaLink="false">tabaqa-golditree</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 GMT</pubDate>
+    <category>bitcoin</category>
+    <description>قدّم مهندس بروتوكول بيتكوين مكسيم أورلوفسكي مقترح soft fork باسم Golditree إلى قائمة بيتكوين البريدية للتطوير. المقترح يضيف صيغة مخرجات SegWit v2 تعتمد على تعهدات هاش وتوقيعات Decaf448، مع إبقاء أنواع العناوين الحالية اختيارية وقابلة للصرف. يضم ستة مسودات BIP جديدة إلى جانب BIP-54 المنشور سابقًا. — المصدر: Crypto Times (2026-12-14) https://www.cryptotimes.io/2026/12/14/bitcoin-developer-proposes-golditree-soft-fork-to-harden-cryptography/</description>
+  </item>
+  <item>
+    <title>أمريكا تفتح باب تراخيص مُصدري العملات المستقرة قبل موعد ١٨ يناير</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/occ-window</link>
+    <guid isPermaLink="false">tabaqa-occ-window</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 GMT</pubDate>
+    <category>regulation</category>
+    <description>فتح مكتب مراقب العملة الأمريكي (OCC) باب تقديم طلبات الترخيص لمُصدري العملات المستقرة، ودعا المُصدّرين الحاليين إلى طلب استثناءات «في أسرع وقت». الموعد النهائي ١٨ يناير، وهو التاريخ الذي يصبح فيه قانون GENIUS ساريًا بالكامل. الاستثناءات تمنح تغطية مؤقتة وتنتهي عند الموافقة على الطلب أو بعد ثلاثة أشهر من رفضه أو إعادته. — المصدر: CoinDesk (2026-12-14) https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action</description>
+  </item>
+  <item>
+    <title>اليابان وكوريا الجنوبية: تجربة عملات مستقرة بالين والوون للمدفوعات العابرة للحدود</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/sbi-kbank</link>
+    <guid isPermaLink="false">tabaqa-sbi-kbank</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 GMT</pubDate>
+    <category>payments</category>
+    <description>اتفقت مجموعة SBI اليابانية والبنك الرقمي الكوري Kbank على استكشاف مدفوعات عابرة للحدود بعملات مستقرة مقوّمة بالين والوون. بنك SBI Shinsei وKbank يخططان لتجربة إثبات مفهوم على شبكة اختبار باستخدام عملة JPYSC المرتبطة بالين وعملات أخرى، لتقييم جدوى التحويلات والمدفوعات بين البلدين. — المصدر: Cointelegraph (2026-12-14) https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments</description>
+  </item>
+  <item>
+    <title>اليابان: تجربة دفع بـUSDC وJPYC داخل متجر ماتسويا جينزا</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/jcb-matsuya</link>
+    <guid isPermaLink="false">tabaqa-jcb-matsuya</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 GMT</pubDate>
+    <category>payments</category>
+    <description>أطلقت JCB وDigital Garage مع Canal Payment Service وماتسويا تجربة دفع بالعملات المستقرة في أجزاء من متجر ماتسويا جينزا في طوكيو. التجربة تعمل من ١٤ ديسمبر حتى ٢٨ فبراير ٢٠٢٧، وتستهدف الزوار الأجانب أساسًا. يمكن الدفع بـUSDC على شبكات Arc وBase وPolygon، وبـJPYC على Polygon، وتحصّل JCB العملات المستقرة من العملاء وتُسوّي مع التجار بالعملة المحلية. — المصدر: crypto.news (2026-12-14) https://crypto.news/japan-jcb-digital-garage-usdc-jpyc-stablecoin-payments/</description>
+  </item>
+  <item>
+    <title>طابور الخروج من staking في إيثيريوم صار أطول من طابور الدخول</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/eth-exit-queue</link>
+    <guid isPermaLink="false">tabaqa-eth-exit-queue</guid>
+    <pubDate>Sun, 13 Dec 2026 09:00:00 GMT</pubDate>
+    <category>ethereum</category>
+    <description>كان نحو ١.٤٧ مليون إيثر في انتظار الخروج من الـstaking يوم الأحد بانتظار يتجاوز ٢٥ يومًا، مقابل ٤٠٥ آلاف إيثر في طابور الدخول، بحسب CoinDesk. الطابوران انعكسا منذ أكتوبر حين كان الانتظار للدخول نحو ٢٥ يومًا. الخبراء لفتوا إلى أن طابور الخروج لا يدل على نية البيع، ومطوّرو إيثيريوم رفضوا طلب Lido تأجيل الترقية القادمة أسبوعًا. — المصدر: CoinDesk (2026-12-13) https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out</description>
+  </item>
+  <item>
+    <title>بيتكوين: تصميم مقترح لترقية التشفير، ومخاوف من نقاط ضعف في رياضيات مستخدمة</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/optech-435</link>
+    <guid isPermaLink="false">tabaqa-optech-435</guid>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 GMT</pubDate>
+    <category>bitcoin</category>
+    <description>حملت نشرة Bitcoin Optech الأسبوعية تصميمًا مقترحًا لترقية تشفير بيتكوين من مجموعة عشرة مطوّرين يعتزمون إعداد مسودات BIP مع كود. النشرة ذكرت أن Anthropic وOpenAI قالتا إن باحثيهما وجدوا، أثناء اختبار نماذج غير منشورة، نقاط ضعف في رياضيات تشفير مستخدمة على نطاق واسع، دون نشر التفاصيل ودون وصفها كتهديد فوري للعامة. — المصدر: Bitcoin Optech (2026-12-11) https://bitcoinops.org/en/newsletters/2026/12/11/</description>
+  </item>
+  <item>
+    <title>قاضٍ في واشنطن: خدمة staking في Coinbase ليست ورقة مالية</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/coinbase-staking-ruling</link>
+    <guid isPermaLink="false">tabaqa-coinbase-staking-ruling</guid>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 GMT</pubDate>
+    <category>regulation</category>
+    <description>قضى قاضٍ إداري في ولاية واشنطن بأن خدمة staking في Coinbase لا تُعدّ طرحًا لأوراق مالية تحت قانون الولاية، وألغى غرامة مقترحة بقيمة ٤ ملايين دولار وأمرًا بوقف النشاط وطلب تكاليف تحقيق. القضية تعود إلى يونيو ٢٠٢٣، والحكم ليس نهائيًا: لكل طرف ٢٠ يومًا لطلب مراجعة من مدير الدائرة. القاضي استند إلى موقف هيئة الأوراق المالية الأمريكية من staking في ٢٠٢٥ و٢٠٢٦. — المصدر: Cointelegraph (2026-12-11) https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities</description>
+  </item>
+  <item>
+    <title>Lighter تستبدل منحنى BN254 بعد تحذير إيثيريوم التشفيري</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/lighter-bn254</link>
+    <guid isPermaLink="false">tabaqa-lighter-bn254</guid>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 GMT</pubDate>
+    <category>zk</category>
+    <description>أزال منصة Lighter للعقود الدائمة منحنى BN254 من نظام إثباته على إيثيريوم واستبدله بـBLS12-381، بحسب crypto.news. الخطوة تأتي بعد تحذير مؤسسة إيثيريوم من أن BN254 لم يعد آمنًا حتى أمام هجمات الحوسبة التقليدية. BLS12-381 يمنح هامش أمان أعلى لكنه يبقى عرضة لهجمات قوية بما يكفي. — المصدر: crypto.news (2026-12-11) https://crypto.news/lighter-bn254-ethereum-proof-system-upgrade/</description>
+  </item>
+  <item>
+    <title>إيثيريوم تحذف ترقيات غير ضرورية لصالح إجماع مقاوم للحوسبة الكمومية</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/eth-shelves-upgrades</link>
+    <guid isPermaLink="false">tabaqa-eth-shelves-upgrades</guid>
+    <pubDate>Thu, 10 Dec 2026 09:00:00 GMT</pubDate>
+    <category>ethereum</category>
+    <description>اتفق مطوّرو إيثيريوم الأساسيون على إزالة الترقيات غير الحرجة من ترقية Hegotá لتسريع الطريق إلى إجماع آمن ضد الحوسبة الكمومية. جاء ذلك بعد قول فيتاليك بوتيرين إن التشفير الذي يعتمد عليه مدققو الشبكة «لم يعد آمنًا بشكل مريح». — المصدر: The Block (2026-12-10) https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252</description>
+  </item>
+  <item>
+    <title>سولانا تخفض تكلفة تخزين الحسابات ٦٣٪ بالتخفيض الثالث للإيجار</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/solana-rent-63</link>
+    <guid isPermaLink="false">tabaqa-solana-rent-63</guid>
+    <pubDate>Thu, 10 Dec 2026 09:00:00 GMT</pubDate>
+    <category>solana</category>
+    <description>فعّلت سولانا المرحلة الثالثة من خطة خفض الإيجار، فانخفض مبلغ الوديعة المطلوبة لتخزين حساب على الشبكة بنسبة ٦٣٪ عن السعر الأصلي، بحسب crypto.news. التخفيض يخص ما يودعه المستخدمون والمطوّرون لفتح حسابات وبيانات على السلسلة. — المصدر: crypto.news (2026-12-10) https://crypto.news/solana-cuts-account-storage-costs-by-63-as-third-rent-reduction-goes-live/</description>
+  </item>
+  <item>
+    <title>Arbitrum تطلق Morpho Midnight لإقراض بفائدة ثابتة</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/morpho-midnight-arb</link>
+    <guid isPermaLink="false">tabaqa-morpho-midnight-arb</guid>
+    <pubDate>Thu, 10 Dec 2026 09:00:00 GMT</pubDate>
+    <category>defi</category>
+    <description>أضافت Arbitrum سوق Morpho Midnight على Arbitrum One، ما يتيح لشركات التقنية المالية الوصول إلى أسواق ائتمان بفائدة ثابتة لثلاث عملات مستقرة مقوّمة بالدولار: USDG وUSDT وUSDC. Coinbase كانت قد أطلقت في سبتمبر قروض USDC بفائدة ثابتة مدعومة بالبيتكوين عبر Midnight. — المصدر: crypto.news (2026-12-10) https://crypto.news/arbitrum-morpho-midnight-fixed-rate-lending/</description>
+  </item>
+  <item>
+    <title>الاتحاد الأوروبي يقترح حظر معاملات على KuCoin في حزمة عقوبات روسيا</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/eu-kucoin</link>
+    <guid isPermaLink="false">tabaqa-eu-kucoin</guid>
+    <pubDate>Thu, 10 Dec 2026 09:00:00 GMT</pubDate>
+    <category>regulation</category>
+    <description>اقترحت المفوضية الأوروبية حظر معاملات على منصة KuCoin ضمن حزمة عقوبات جديدة على روسيا لا تزال الدول الأعضاء تتفاوض عليها، بحسب وثيقة اطلعت عليها رويترز. القائمة تضم ١٦ بنكًا وشركة مدفوعات وعملات رقمية من روسيا وبريطانيا وفيتنام وكندا وآسيا الوسطى، وتقول المفوضية إنها «تعطّل العقوبات بشكل كبير». KuCoin نفت الاتهام ووصفت الإجراء المقترح بأنه «لا أساس له وغير عادل». — المصدر: Reuters (2026-12-10) https://live.euronext.com/en/financial-news/eu-proposes-ban-crypto-exchange-kucoin-russia-sanctions-package-document-shows</description>
+  </item>
+  <item>
+    <title>مؤسسة إيثيريوم تدفع Hegotá إلى الربع الأول من ٢٠٢٧ لمواجهة تهديد الحوسبة الكمومية</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/ef-war-mode</link>
+    <guid isPermaLink="false">tabaqa-ef-war-mode</guid>
+    <pubDate>Wed, 09 Dec 2026 09:00:00 GMT</pubDate>
+    <category>ethereum</category>
+    <description>تريد مؤسسة إيثيريوم تسريع ترقية Hegotá إلى الربع الأول من ٢٠٢٧، لتوفير تقنية محافظ مقاومة للحوسبة الكمومية للمستخدمين بينما يعمل المطوّرون على تأمين آلية الإجماع نفسها، بحسب Decrypt. الخطوة تأتي بعد تحذيرات من أن التشفير الحالي لم يبقَ آمنًا بشكل مريح. — المصدر: Decrypt (2026-12-09) https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade</description>
+  </item>
+  <item>
+    <title>سولانا تضم Mastercard وStripe وCoinbase إلى استعداداتها للحوسبة الكمومية</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/solana-mastercard-pq</link>
+    <guid isPermaLink="false">tabaqa-solana-mastercard-pq</guid>
+    <pubDate>Wed, 09 Dec 2026 09:00:00 GMT</pubDate>
+    <category>solana</category>
+    <description>تعمل سولانا مع Mastercard وStripe وCoinbase على ترقيات أمنية مخططة في ٢٠٢٧ لحماية الأصول الرقمية من تهديدات الحوسبة الكمومية، بحسب CoinDesk. الجهد يأتي ضمن سباق بين مطوّري الشبكات لتأمين التشفير قبل أن تصبح الحواسيب الكمومية القوية عملية. — المصدر: CoinDesk (2026-12-09) https://www.coindesk.com/business/2026/12/09/solana-aims-to-get-ahead-of-quantum-threats-with-mastercard-stripe-coinbase-on-board</description>
+  </item>
+  <item>
+    <title>OCC والخزانة يستكملان قواعد مكافحة غسل الأموال في قانون العملات المستقرة</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/occ-genius-aml</link>
+    <guid isPermaLink="false">tabaqa-occ-genius-aml</guid>
+    <pubDate>Wed, 09 Dec 2026 09:00:00 GMT</pubDate>
+    <category>regulation</category>
+    <description>قال مراقب العملة الأمريكي جوناثان جولد إن مكتبه سيصدر بقية لوائح قانون GENIUS قبل موعد تنفيذه في ١٨ يناير. المتبقي قواعد تحدد كيف تدير شركات العملات المستقرة ضوابط قانون السرية المصرفية لمنع غسل الأموال، بحسب CoinDesk. — المصدر: CoinDesk (2026-12-09) https://www.coindesk.com/policy/2026/12/09/u-s-occ-treasury-finishing-genius-act-stablecoin-rules-on-illicit-finance-controls</description>
+  </item>
+  <item>
+    <title>ديمقراطيون في مجلس النواب يرون فرصة لنسخة جديدة من قانون CLARITY</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/clarity-democrats</link>
+    <guid isPermaLink="false">tabaqa-clarity-democrats</guid>
+    <pubDate>Wed, 09 Dec 2026 09:00:00 GMT</pubDate>
+    <category>regulation</category>
+    <description>قال عدد من الديمقراطيين إن الجيل الجديد في الكونغرس قد يفتح مجالًا لاستكمال تشريع هيكل سوق الأصول الرقمية في الدورة القادمة، بحسب CoinDesk. أي نسخة جديدة من قانون CLARITY ستضطر إلى معالجة أسئلة أخلاقيات الحكومة التي لم يحسمها مجلس الشيوخ الحالي. — المصدر: CoinDesk (2026-12-09) https://www.coindesk.com/policy/2026/12/09/some-u-s-house-democrats-think-there-s-still-a-place-for-next-version-of-clarity-act</description>
+  </item>
+  <item>
+    <title>رئيس CFTC: مزيد من التنظيم قادم وحماية لمطوّري البرمجيات</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/cftc-selig</link>
+    <guid isPermaLink="false">tabaqa-cftc-selig</guid>
+    <pubDate>Wed, 09 Dec 2026 09:00:00 GMT</pubDate>
+    <category>regulation</category>
+    <description>قال رئيس هيئة تداول السلع الآجلة الأمريكية مايكل سيليغ إن الهيئة ستنجز «الكثير» في السنوات القادمة، وتعهّد بحماية مطوّري البرمجيات، في كلمة أمام قمة سياسات جمعية البلوكشين، بحسب The Block. — المصدر: The Block (2026-12-09) https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540</description>
+  </item>
+  <item>
+    <title>باحث ستانفورد: مخطط تشفير جديد قد يمكّن بيتكوين من فرض شروط معقّدة بدون soft fork</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/tse-praxis</link>
+    <guid isPermaLink="false">tabaqa-tse-praxis</guid>
+    <pubDate>Wed, 09 Dec 2026 09:00:00 GMT</pubDate>
+    <category>bitcoin</category>
+    <description>قال أستاذ ستانفورد ومؤسس Babylon ديفيد تسي إن Praxis، وهو شكل جديد من تشفير الشهود، قد يتيح لبيتكوين فرض شروط معقّدة دون مشغّل ودون soft fork. التصميم المنشور في ورقة نوفمبر ينتج نصًا مشفّرًا بحجم ٨ جيجابايت يعالجه حاسوب محمول في ثوانٍ، بحسب The Block. — المصدر: The Block (2026-12-09) https://www.theblock.co/news/ecosystems/2026-12-09-david-tse-bitcoin-encryption-scheme-praxis-452558</description>
+  </item>
+  <item>
+    <title>بنك إيطاليا يقترح نموذج سرية للتحويلات بين البنوك بإثباتات المعرفة الصفرية</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/banca-italia-zk</link>
+    <guid isPermaLink="false">tabaqa-banca-italia-zk</guid>
+    <pubDate>Wed, 09 Dec 2026 09:00:00 GMT</pubDate>
+    <category>zk</category>
+    <description>نشر بنك إيطاليا المركزي ورقة تقترح نموذجًا للسرية في التحويلات بين البنوك على دفاتر موزعة مصرّح بها، يعتمد على إثباتات المعرفة الصفرية وتمثيل مشفّر للأرصدة. النموذج لا يستهدف إخفاء الهوية الكامل: المؤسسة المرسلة تبقى معروفة ومسؤولة، بينما تُخفى هوية المستلم والمبلغ عن غير المصرّح لهم، مع آلية إفصاح للجهات الرقابية. — المصدر: Banca d'Italia (2026-12-09) https://www.bancaditalia.it/media/notizia/confidential-interbank-transfers-with-zero-knowledge-proofs-and-selective-disclosure/</description>
+  </item>
+  <item>
+    <title>Stripe توسّع تحويل العملات المستقرة إلى حسابات بنكية بـ٥١ عملة</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/stripe-payouts-51</link>
+    <guid isPermaLink="false">tabaqa-stripe-payouts-51</guid>
+    <pubDate>Wed, 09 Dec 2026 09:00:00 GMT</pubDate>
+    <category>payments</category>
+    <description>وسّعت Stripe مدفوعاتها من العملات المستقرة إلى الحسابات البنكية لتغطي ٥١ عملة. الشركات الأمريكية المدعوة يمكنها الدفع من أرصدة Open USD أو USDC، ويستلم المستفيدون عملتهم المحلية في حساباتهم البنكية، بحسب The Defiant. — المصدر: The Defiant (2026-12-09) https://thedefiant.io/converge/tradfi-and-fintech/stripe-expands-stablecoin-to-bank-payouts-to-51-currencies</description>
+  </item>
+  <item>
+    <title>مطوّرو بيتكوين يفصّلون تصميم ترقية ما بعد الكم: SHRINCS وP-521</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/bitcoin-pq-design</link>
+    <guid isPermaLink="false">tabaqa-bitcoin-pq-design</guid>
+    <pubDate>Tue, 08 Dec 2026 09:00:00 GMT</pubDate>
+    <category>bitcoin</category>
+    <description>فصّلت مجموعة من مطوّري بيتكوين تصميم نوع مخرجات جديد مقاوم للحوسبة الكمومية، يستخدم شجرة ميركل من سكربتات شبيهة بـTapscript، مع مخطط التوقيع SHRINCS ركيزة أساسية ومنحنى P-521 كخيار لتسهيل التبني، بحسب The Block. التصميم يأتي وسط دعم معلن من شركات كبيرة لجهود تأمين الشبكة. — المصدر: The Block (2026-12-08) https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186</description>
+  </item>
+  <item>
+    <title>SEC تقترح إطارًا لحفظ الأصول المرمّزة عند الوسطاء الماليين</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/sec-tokenized-custody</link>
+    <guid isPermaLink="false">tabaqa-sec-tokenized-custody</guid>
+    <pubDate>Tue, 08 Dec 2026 09:00:00 GMT</pubDate>
+    <category>regulation</category>
+    <description>اقترحت هيئة الأوراق المالية الأمريكية توضيح كيفية حماية الوسطاء للأوراق المالية المرمّزة، ووضع حمايات مشابهة للأصول الرقمية غير الورقية. المقترح يتيح لوسيط واحد حفظ الأوراق التقليدية والمرمّزة والأصول الرقمية الأخرى، ويغطي متطلبات رأس المال للعملات المستقرة، وهو مفتوح للتعليق العام ٦٠ يومًا. — المصدر: CoinDesk (2026-12-08) https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets</description>
+  </item>
+  <item>
+    <title>مؤسسة إيثيريوم: منحنى BN254 لم يبقَ آمنًا، وفرق ZK تسرّع الهجرة</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/bn254-warning</link>
+    <guid isPermaLink="false">tabaqa-bn254-warning</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 GMT</pubDate>
+    <category>zk</category>
+    <description>حذّرت مؤسسة إيثيريوم من أن منحنى BN254 لم يبقَ آمنًا الاعتماد عليه، حتى أمام مهاجمين بلا حواسيب كمومية، وهو المنحنى الذي تستخدمه أنظمة إثبات كثيرة على إيثيريوم، بحسب Bankless. الطبقة الأساسية لإيثيريوم وأرصدة ETH والرموز العادية ليست في خطر مباشر، لكن العقود غير القابلة للترقية كانت المشكلة، ونصحت المؤسسة بسحب تدريجي من أحد تلك التجمعات بمعدل سحب واحد لكل إيداع. — المصدر: Bankless (2026-12-07) https://www.bankless.com/read/news/zk-teams-scramble-after-ethereum-foundation-declares-bn254-insecure</description>
+  </item>
+  <item>
+    <title>سولانا: خطة لتأمين الأصول ضد الحوسبة الكمومية قبل ٣١ مارس ٢٠٢٧</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/solana-pq-update</link>
+    <guid isPermaLink="false">tabaqa-solana-pq-update</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 GMT</pubDate>
+    <category>solana</category>
+    <description>قالت مؤسسة سولانا إن العمل جارٍ على تأمين الأصول على الشبكة الرئيسية ضد الحوسبة الكمومية بحلول ٣١ مارس ٢٠٢٧. Anza تشغّل مجموعة نماذج أولية على Agave كل توقيعاتها بعد-كمومية وتستمر عند ١٨ ألف معاملة في الثانية. Squads لديها تنفيذ توقيع Falcon-512 يعمل على الشبكة الرئيسية، وML-DSA موجود حاليًا في شبكة التطوير. — المصدر: Solana Foundation (2026-12-14) https://solana.com/news/post-quantum-update-december-14</description>
+  </item>
+  <item>
+    <title>مطوّرو Bitcoin Core يعدون بمقترحات لمعالجة الكم قبل نهاية يناير ٢٠٢٧</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/bitcoin-core-jan2027</link>
+    <guid isPermaLink="false">tabaqa-bitcoin-core-jan2027</guid>
+    <pubDate>Thu, 03 Dec 2026 09:00:00 GMT</pubDate>
+    <category>bitcoin</category>
+    <description>وعد مجموعة من مطوّري Bitcoin Core بجعل التوقيعات بعد-الكمومية أولويتهم القصوى، وتحديد نهاية يناير ٢٠٢٧ موعدًا لمقترحات أولية. كتب مات كورالو وآخرون أن العمل جارٍ منذ فترة وأن مسودات BIP موجودة ومسارات الترقية نوقشت بتوسّع، بحسب CoinDesk. — المصدر: CoinDesk (2026-12-03) https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027</description>
+  </item>
+  <item>
+    <title>Lido تطلق سوق إقراض على الشبكة الرئيسية بمبدأ «الأمان أولًا»</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/lido-lend</link>
+    <guid isPermaLink="false">tabaqa-lido-lend</guid>
+    <pubDate>Thu, 03 Dec 2026 09:00:00 GMT</pubDate>
+    <category>defi</category>
+    <description>أعلنت Lido إطلاق Lido Lend على الشبكة الرئيسية، بسوق أول لـETH وwstETH، مبني على أسواق إقراض معزولة وضوابط أمان موجّهة للمقرضين طويلي الأجل. الشركة تقول إن التصميم يبني على ست سنوات من تشغيل بنية تحتية دون حوادث أمنية كبيرة. — المصدر: Lido Blog (2026-12-03) https://blog.lido.fi/presenting-lido-lend-security-first-lending/</description>
+  </item>
+  <item>
+    <title>Binance: اعتذار عن اختراق ٦.٣ مليار دولار وصندوق الأمان لم يكتمل</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/binance-apology</link>
+    <guid isPermaLink="false">tabaqa-binance-apology</guid>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 GMT</pubDate>
+    <category>security</category>
+    <description>اعتذر الرئيس التنفيذي المشارك في Binance ريتشارد تينغ عن اختراق أكتوبر الذي قدّرت محققون أمريكيون ومحللون أنه نُفّذ من مجموعة كورية شمالية وبلغ ٦.٣ مليار دولار. قالت المنصة إنها عوّضت أصول العملاء بالكامل واستأنفت السحب الشهر الماضي وكلّفت شركات خارجية بتدقيق أمني، وصندوق الأمان الخاص بها لا يزال دون هدف المليار دولار. — المصدر: CoinDesk (2026-12-02) https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open</description>
+  </item>
+  <item>
+    <title>سولانا تفعّل SIMD-0512 لتقليل كلفة التحقق من التوقيعات</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/simd-0512</link>
+    <guid isPermaLink="false">tabaqa-simd-0512</guid>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 GMT</pubDate>
+    <category>solana</category>
+    <description>فعّلت سولانا ترقية SIMD-0512 على الشبكة الرئيسية عند epoch 1103، وأضافت تجزئة SHA-512 أصلية تتيح للتطبيقات تنفيذ عمليات تشفيرية بموارد حسابية أقل بكثير، بحسب crypto.news. — المصدر: crypto.news (2026-12-02) https://crypto.news/solana-simd-0512-upgrade-sha512-signature-verification/</description>
+  </item>
+  <item>
+    <title>OCBC السنغافوري يجرّب مدفوعات عملات مستقرة بين الشركات</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/ocbc-straitsx</link>
+    <guid isPermaLink="false">tabaqa-ocbc-straitsx</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 GMT</pubDate>
+    <category>payments</category>
+    <description>أطلق بنك OCBC تجربة مع StraitsX لمدفوعات بين الشركات عابرة للحدود بالعملات المستقرة، تربط التسوية بالعملات المستقرة بحسابات البنك القائمة للعملاء. البنية تستخدم محفظة مخصّصة من StraitsX للتحصيل والامتثال، بينما يتولى OCBC التحويل إلى العملة المحلية. — المصدر: The Block (2026-11-23) https://www.theblock.co/news/business/2026-11-23-ocbc-straitsx-pilot-stablecoin-payments-444880</description>
+  </item>
+  <item>
+    <title>Lighter توقف السحب بعد تسريب مفتاح API وسرقة ١٠.٤ مليون دولار</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/lighter-exploit</link>
+    <guid isPermaLink="false">tabaqa-lighter-exploit</guid>
+    <pubDate>Mon, 16 Nov 2026 09:00:00 GMT</pubDate>
+    <category>security</category>
+    <description>أوقفت منصة Lighter السحب بعد اختراق مرتبط بمفتاح API مسرّب لأحد المتداولين، وقالت إن البروتوكول والعقود الذكية لم تتأثر. تتبّع المحققون نحو ١٠.٤ مليون دولار من USDC، بينما ظل تقدير أعلى بـ١٥.٥ مليون دولار غير مؤكد من المنصة، بحسب CoinDesk. — المصدر: CoinDesk (2026-11-16) https://www.coindesk.com/tech/2026/11/16/lighter-suspends-all-withdrawals-after-usd10-4-million-crypto-exploit</description>
+  </item>
+</channel>
+</rss>
