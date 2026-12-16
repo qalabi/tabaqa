@@ -249,7 +249,9 @@
   function updateCount() {
     const el = $('#count');
     if (!el) return;
-    const n = STORIES.filter(match).length;
+    const lead = STORIES.find((s) => s.lead) || STORIES[0];
+    const skip = (window.__aside || []).concat([lead.s]);
+    const n = STORIES.filter((s) => skip.indexOf(s.s) === -1).filter(match).length;
     el.textContent = ar() ? toArNum(n) + ' خبرًا' : n + ' stories';
   }
 
