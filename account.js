@@ -1,41 +1,23 @@
-/* Tabaqa account layer — client-side only. No server, no email, no password.
-   Keys are generated in the browser; the 12-word BIP39 phrase is the only way back in. */
+/* Browser-local Tabaqa reading profile. Never accepts wallet phrases. */
 (function () {
-  const B = window.BIP39;
+  const walletWords = new Set(window.BIP39 || []);
   const enc = new TextEncoder();
-  const VKEY = 'tabaqa.vault.v1';
+  const VKEY = 'tabaqa.vault.v2';
   const b64 = (buf) => btoa(String.fromCharCode.apply(null, new Uint8Array(buf))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
   const unb64 = (s) => { s = String(s).replace(/-/g, '+').replace(/_/g, '/'); const pad = s.length % 4 ? '='.repeat(4 - (s.length % 4)) : ''; return Uint8Array.from(atob(s + pad), (c) => c.charCodeAt(0)); };
   const hex = (buf) => Array.prototype.map.call(new Uint8Array(buf), (b) => ('0' + b.toString(16)).slice(-2)).join('');
   const sha256 = (bytes) => crypto.subtle.digest('SHA-256', bytes);
-  const ab2b = (buf) => btoa(String.fromCharCode.apply(null, new Uint8Array(buf)));
 
   let S = null;           // session (in memory only)
   let listeners = [];
   const onChange = (fn) => listeners.push(fn);
   const fire = () => listeners.forEach((f) => f());
 
-  /* ---------- mnemonic (BIP39, 12 words) ---------- */
-  async function entropyToWords(ent) {
-    const h = new Uint8Array(await sha256(ent));
-    let bits = Array.prototype.map.call(ent, (b) => ('00000000' + b.toString(2)).slice(-8)).join('');
-    bits += Array.prototype.map.call(h, (b) => ('00000000' + b.toString(2)).slice(-8)).join('').slice(0, ent.length / 4);
-    const out = [];
-    for (let i = 0; i < bits.length; i += 11) out.push(B[parseInt(bits.slice(i, i + 11), 2)]);
-    return out;
+  function looksLikeWallet(value) {
+    const words = value.normalize('NFKD').trim().toLowerCase().match(/[a-z]+/g) || [];
+    return (words.length === 12 || words.length === 24) &&
+      words.filter(word => walletWords.has(word)).length >= words.length - 1;
   }
-  async function checkWords(words) {
-    if (!words || words.length !== 12) return false;
-    const idx = words.map((w) => B.indexOf(w));
-    if (idx.some((i) => i < 0)) return false;
-    let bits = idx.map((i) => ('00000000000' + i.toString(2)).slice(-11)).join('');
-    const ent = new Uint8Array(16);
-    for (let i = 0; i < 16; i++) ent[i] = parseInt(bits.slice(i * 8, i * 8 + 8), 2);
-    const h = new Uint8Array(await sha256(ent));
-    const expect = Array.prototype.map.call(h, (b) => ('00000000' + b.toString(2)).slice(-8)).join('').slice(0, 4);
-    return expect === bits.slice(128);
-  }
-  const phrase = (words) => words.join(' ');
 
   /* ---------- keys ---------- */
   async function deriveAes(mnemonic, salt) {
@@ -74,24 +56,26 @@
 
   /* ---------- public API ---------- */
   async function create() {
-    const words = await entropyToWords(crypto.getRandomValues(new Uint8Array(16)));
+    if (readVault()) throw new Error('Profile already exists');
+    const code = 'tabaqa-' + hex(crypto.getRandomValues(new Uint8Array(24)));
     const { priv, pub, addr } = await newKeypair();
     const salt = crypto.getRandomValues(new Uint8Array(16));
-    const aes = await deriveAes(phrase(words), salt);
+    const aes = await deriveAes(code, salt);
     const created = new Date().toISOString();
     const box = await seal(salt, aes, { priv, saved: [], digest: false, created });
-    writeVault({ v: 1, addr, salt: b64(salt), iv: box.iv, ct: box.ct, pub: { kty: pub.kty, crv: pub.crv, x: pub.x, y: pub.y } });
+    writeVault({ v: 2, addr, salt: b64(salt), iv: box.iv, ct: box.ct, pub: { kty: pub.kty, crv: pub.crv, x: pub.x, y: pub.y } });
     S = { addr, pub, priv, aes, saved: [], digest: false, created };
     fire();
-    return { words, addr };
+    return { code, addr };
   }
-  async function unlock(words) {
-    const clean = words.map((w) => String(w).trim().toLowerCase()).filter(Boolean);
-    if (!(await checkWords(clean))) return { ok: false, error: 'checksum' };
+  async function unlock(value) {
+    const clean = String(value).trim();
+    if (looksLikeWallet(clean)) return { ok: false, error: 'wallet' };
+    if (!/^tabaqa-[0-9a-f]{48}$/.test(clean)) return { ok: false, error: 'format' };
     const v = readVault();
     if (!v) return { ok: false, error: 'empty' };
     try {
-      const aes = await deriveAes(phrase(clean), unb64(v.salt));
+      const aes = await deriveAes(clean, unb64(v.salt));
       const data = await open(unb64(v.salt), aes, v);
       S = { addr: v.addr, pub: v.pub, priv: data.priv, aes, saved: data.saved || [], digest: !!data.digest, created: data.created };
       fire();
@@ -103,6 +87,8 @@
   function logout() { S = null; fire(); }
   const isLoggedIn = () => !!S;
   const address = () => (S ? S.addr : '');
+  const createdAt = () => (S ? S.created : '');
+  const digestEnabled = () => !!(S && S.digest);
   const saved = () => (S ? S.saved.slice() : []);
   const isSaved = (slug) => !!S && S.saved.indexOf(slug) > -1;
   async function toggleSave(slug) {
@@ -125,22 +111,16 @@
       return await crypto.subtle.verify({ name: 'ECDSA', hash: 'SHA-256' }, key, unb64(sig), enc.encode(JSON.stringify(obj)));
     } catch (e) { return false; }
   }
-  async function shareLink() {
-    const payload = { a: S.addr, k: S.pub, c: S.created, s: S.saved.slice(), d: !!S.digest, t: new Date().toISOString().slice(0, 10) };
+  async function shareLink(selected = []) {
+    const payload = { a: S.addr, k: S.pub, c: S.created, s: S.saved.filter(slug => selected.includes(slug)), t: new Date().toISOString().slice(0, 10) };
     const sig = await signPayload(payload);
     return location.origin + location.pathname + '#/u/' + S.addr + '?p=' + b64(enc.encode(JSON.stringify(payload))) + '&s=' + sig;
   }
-  async function backupText(words) {
-    return 'Tabaqa account backup\naddress: ' + S.addr + '\ncreated: ' + S.created +
-      '\n\n12 words (the only way back in):\n' + words.join(' ') +
-      '\n\nIf these words are lost there is no reset, no recovery, no support.\nThis page keeps no copy.';
-  }
-
   window.ACCT = {
-    create, unlock, logout, isLoggedIn, address, saved, isSaved, toggleSave, setDigest,
-    shareLink, verifyPayload, backupText, onChange,
+    create, unlock, logout, isLoggedIn, address, createdAt, digestEnabled, saved, isSaved, toggleSave, setDigest,
+    shareLink, verifyPayload, onChange,
     vaultExists: () => !!readVault(),
     vaultAddr: () => { const v = readVault(); return v ? v.addr : ''; },
-    hasWords: (w) => checkWords(w)
+    hasLegacyProfile: () => !!localStorage.getItem('tabaqa.vault.v1')
   };
 })();
