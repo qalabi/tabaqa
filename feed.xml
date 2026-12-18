@@ -6,7 +6,79 @@
   <atom:link href="https://qalabi.github.io/tabaqa/feed.xml" rel="self" type="application/rss+xml" />
   <description>Web3 news with original sources and visible dates. No recommendations, no price forecasts.</description>
   <language>ar</language>
-  <lastBuildDate>Wed, 16 Dec 2026 09:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 09:00:00 GMT</lastBuildDate>
+  <item>
+    <title>«Waystone»: نوع مخرجات جديد في بيتكوين بتوقيعات مقاومة للكم</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/waystone-p2mr</link>
+    <guid isPermaLink="false">tabaqa-waystone-p2mr</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 GMT</pubDate>
+    <category>bitcoin</category>
+    <description>قدّم مطوّر Bitcoin Core بيتر وويل نوع مخرجات جديد باسم P2MR داخل تصميم Waystone، يدعم أكثر من مخطط توقيع: P-521 وSHRINCS وتوقيعات هجينة. التصميم يمنع إن الأموال المرسلة لهذا النوع تتصرّف بتوقيع secp256k1 وحده، بحسب TokenPost. — المصدر: TokenPost (2026-12-18) https://www.tokenpost.com/news/technology/77828</description>
+  </item>
+  <item>
+    <title>سولانا تنقل هدف ما بعد الكم إلى فبراير ٢٠٢٧، بما فيه الإجماع</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/solana-pq-feb</link>
+    <guid isPermaLink="false">tabaqa-solana-pq-feb</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 GMT</pubDate>
+    <category>solana</category>
+    <description>قال مطوّرو سولانا الأساسيون إنهم يستهدفون فبراير ٢٠٢٧ لتأمين الأصول ولأمان الإجماع ضد الحوسبة الكمومية: تقديم شهر في الأصول ونحو تسعة أشهر في الإجماع. الخطوة جاءت بعد تشغيل مجموعة نماذج أولية على Agave بتوقيعات Falcon-512 وML-DSA-44 وSLH-DSA-128s وبمعدل معاملات مرتفع مستقر. — المصدر: Solana Foundation (2026-12-17) https://solana.com/news/solana-accelerates-post-quantum-roadmap-to-february-including-consensus</description>
+  </item>
+  <item>
+    <title>إيثيريوم تثبّت ٢٦ يناير لـGlamsterdam وتضيّق نطاق Hegotá</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/acde-251</link>
+    <guid isPermaLink="false">tabaqa-acde-251</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 GMT</pubDate>
+    <category>ethereum</category>
+    <description>أكّد مطوّرو إيثيريوم الأساسيون في اجتماع ACDE #251 يوم ١٧ ديسمبر موعد ٢٦ يناير ٢٠٢٧ لتفعيل Glamsterdam على الشبكة الرئيسية، وضيّقوا نطاق طبقة التنفيذ في Hegotá. ثلاث EIPs انتقلت إلى «مجدولة للتضمين» ورُفض ٢٣ مقترحًا، والهدف devnet أول في ٢١ ديسمبر، بحسب EtherWorld. — المصدر: EtherWorld (2026-12-17) https://etherworld.co/ethereum-protocol-update-acde-251/</description>
+  </item>
+  <item>
+    <title>الهند: لجنة المالية البرلمانية ترفض التقنين الفوري وتطلب مراجعة ضريبة ٣٠٪</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/india-panel</link>
+    <guid isPermaLink="false">tabaqa-india-panel</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 GMT</pubDate>
+    <category>regulation</category>
+    <description>تبنّت لجنة المالية البرلمانية في الهند تقريرها حول الأصول الرقمية يوم ١٦ ديسمبر، ورفضت التقنين الفوري للعملات الرقمية وطلبت مراجعة إطار الضرائب الحالي. رئيس اللجنة بارتروهاري ماهتاب قال إن الهند يجب أن تقوّي آلياتها التنظيمية قبل التقنين، بحسب crypto.news. — المصدر: crypto.news (2026-12-17) https://crypto.news/indias-finance-panel-opposes-crypto-legalization-seeks-30-tax-review/</description>
+  </item>
+  <item>
+    <title>Mercado Bitcoin تعيد السحب بعد ستة أسابيع من الاختراق</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/mercado-reopen</link>
+    <guid isPermaLink="false">tabaqa-mercado-reopen</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 GMT</pubDate>
+    <category>security</category>
+    <description>أعادت منصة Mercado Bitcoin البرازيلية السحب، وسمحت بخروج BTC وETH وUSDT، وصفحة حالة الخدمة في ١٧ ديسمبر تُظهر الإيداع والسحب غير المقيّدين لـ١٨٨ من ٢٢٠ عملة تدعمها المنصة، بحسب Decrypt. — المصدر: Decrypt (2026-12-17) https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack</description>
+  </item>
+  <item>
+    <title>هولندا تقرّ ضريبة على الأرباح غير المحققة من العملات الرقمية في ٢٠٢٩</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/dutch-tax</link>
+    <guid isPermaLink="false">tabaqa-dutch-tax</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 GMT</pubDate>
+    <category>regulation</category>
+    <description>أقرّ مجلس الشيوخ الهولندي إصلاحًا ضريبيًا يجعل من يحتفظ بالعملات الرقمية مباشرة خاضعًا لضريبة على الأرباح غير المحققة بدءًا من ٢٠٢٩، مع ترك الانتقال إلى الضريبة على الأرباح المحققة فقط لتشريع لاحق، بحسب Cointelegraph. — المصدر: Cointelegraph (2026-12-16) https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax</description>
+  </item>
+  <item>
+    <title>Initia تخسر ٣.٥ مليون دولار في ثالث اختراق في أقل من شهرين</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/initia-exploit</link>
+    <guid isPermaLink="false">tabaqa-initia-exploit</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 GMT</pubDate>
+    <category>security</category>
+    <description>أوقفت Initia شبكتها الأساسية وعدة rollups بعد اختراق استغل ثغرة في MoveVM مكّنت المهاجم من انتحال أي عنوان على السلسلة. المهاجم تجاوز حدود السحب وحوّل ٣.٥ مليون دولار من USDC إلى إيثيريوم ثم إلى DAI، ليصل إجمالي خسائر الشبكة إلى نحو ٦.٨ مليون دولار في أقل من ثلاثة أشهر، بحسب The Block. — المصدر: The Block (2026-12-16) https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821</description>
+  </item>
+  <item>
+    <title>Morpho تفتح ٥ مليارات دولار من خزائنها لإقراض بفائدة ثابتة</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/morpho-5b</link>
+    <guid isPermaLink="false">tabaqa-morpho-5b</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 GMT</pubDate>
+    <category>defi</category>
+    <description>فتحت Morpho أسواق Midnight للإقراض بفائدة ثابتة على أكثر من ٥ مليارات دولار من الودائع الموجودة في خزائنها. الودائع غير المستخدمة تفضل منتجة على Blue، والمشرفون يحدّدون الأسعار وتواريخ السداد والحدود، والمحوّل مسجّل على ١٤ شبكة، بحسب crypto.news. — المصدر: crypto.news (2026-12-16) https://crypto.news/morpho-vaults-midnight-fixed-rate-lending/</description>
+  </item>
+  <item>
+    <title>Blockstream تكشف CALLA: أصول سرية مقاومة للكم على Liquid</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/blockstream-calla</link>
+    <guid isPermaLink="false">tabaqa-blockstream-calla</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 GMT</pubDate>
+    <category>zk</category>
+    <description>نشر فريق أبحاث Blockstream مخطط CALLA للأصول السرية بعد-الكمومية على شبكة Liquid، ويقول إنه أصغر ٢ إلى ٢٥ مرة من التصاميم بعد-الكمومية السابقة. التحقق من معاملة بمُدخل واحد ومخرجين يستغرق نحو ٤ مللي ثانية، ومعاملة لـ٣٠ مستفيدًا تقل عن ٤٧ كيلوبايت. — المصدر: Blockstream (2026-12-16) https://blog.blockstream.com/post-quantum-confidential-assets-for-liquid-introducing-calla</description>
+  </item>
   <item>
     <title>تجارب أنزا: التوقيعات الأكبر تترك مساحة أقل للمعاملات</title>
     <link>https://qalabi.github.io/tabaqa/#/story/anza-pq-limits</link>
@@ -14,6 +86,22 @@
     <pubDate>Wed, 16 Dec 2026 09:00:00 GMT</pubDate>
     <category>solana</category>
     <description>أظهرت تجربتان أوليتان أن التوقيعات بعد-الكمومية الأكبر حجمًا تترك مساحة أقل للمعاملات داخل الكتلة على سولانا، بحسب The Defiant. الاختبارات جزء من استهداف المطوّرين تأمين الأصول على الشبكة الرئيسية في مارس ٢٠٢٧. — المصدر: The Defiant (2026-12-16) https://thedefiant.io/news/blockchains/anza-tests-solana-s-post-quantum-transaction-limits</description>
+  </item>
+  <item>
+    <title>Uniswap تقرّ تعديل رسوم v4 للمجمعات ذات الـhooks وخمس شبكات إضافية</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/uniswap-v4-fees</link>
+    <guid isPermaLink="false">tabaqa-uniswap-v4-fees</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
+    <category>defi</category>
+    <description>أقرّ حكام Uniswap ثلاث مقترحات (١٠٣–١٠٥) في ليلة واحدة: قواعد جديدة للـhooks، ورفع رسوم مجمعات التجميع القديمة، وتفعيل رسوم v4 على خمس شبكات إضافية، وحل تراكم رسوم غير محروقة على X Layer. المقترحات بقت قابلة للتنفيذ في ١٧ ديسمبر، بحسب Bankless. — المصدر: Bankless (2026-12-15) https://www.bankless.com/read/news/uniswap-passes-v4-fee-overhaul-for-hooked-pools-and-five-more-chains</description>
+  </item>
+  <item>
+    <title>Coincheck تطلق مدفوعات USDC بكود QR في اليابان</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/coincheck-pay</link>
+    <guid isPermaLink="false">tabaqa-coincheck-pay</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
+    <category>payments</category>
+    <description>أطلقت Coincheck، التابعة لـMonex، خدمة Coincheck Pay للمدفوعات والتبرعات بكود QR بعملة USDC، سارية من ١١ ديسمبر. الخدمة تعمل بترخيص «مزوّد خدمة تبادل أدوات دفع إلكترونية» المسجّل، وهو الترخيص المطلوب للتعامل مع العملات المستقرة في اليابان، بحسب FX News Group. — المصدر: FX News Group (2026-12-15) https://fxnewsgroup.com/forex-news/payments/monexs-coincheck-launches-coincheck-pay/</description>
   </item>
   <item>
     <title>«Glamsterdam» تصل إلى آخر شبكة اختبار قبل الشبكة الرئيسية</title>
@@ -70,6 +158,14 @@
     <pubDate>Mon, 14 Dec 2026 09:00:00 GMT</pubDate>
     <category>payments</category>
     <description>أطلقت JCB وDigital Garage مع Canal Payment Service وماتسويا تجربة دفع بالعملات المستقرة في أجزاء من متجر ماتسويا جينزا في طوكيو. التجربة تعمل من ١٤ ديسمبر حتى ٢٨ فبراير ٢٠٢٧، وتستهدف الزوار الأجانب أساسًا. يمكن الدفع بـUSDC على شبكات Arc وBase وPolygon، وبـJPYC على Polygon، وتحصّل JCB العملات المستقرة من العملاء وتُسوّي مع التجار بالعملة المحلية. — المصدر: crypto.news (2026-12-14) https://crypto.news/japan-jcb-digital-garage-usdc-jpyc-stablecoin-payments/</description>
+  </item>
+  <item>
+    <title>سولانا: خطة لتأمين الأصول ضد الحوسبة الكمومية قبل ٣١ مارس ٢٠٢٧</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/solana-pq-update</link>
+    <guid isPermaLink="false">tabaqa-solana-pq-update</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 GMT</pubDate>
+    <category>solana</category>
+    <description>قالت مؤسسة سولانا إن العمل جارٍ على تأمين الأصول على الشبكة الرئيسية ضد الحوسبة الكمومية بحلول ٣١ مارس ٢٠٢٧. Anza تشغّل مجموعة نماذج أولية على Agave كل توقيعاتها بعد-كمومية وتستمر عند ١٨ ألف معاملة في الثانية. Squads لديها تنفيذ توقيع Falcon-512 يعمل على الشبكة الرئيسية، وML-DSA موجود حاليًا في شبكة التطوير. — المصدر: Solana Foundation (2026-12-14) https://solana.com/news/post-quantum-update-december-14</description>
   </item>
   <item>
     <title>طابور الخروج من staking في إيثيريوم صار أطول من طابور الدخول</title>
@@ -222,14 +318,6 @@
     <pubDate>Mon, 07 Dec 2026 09:00:00 GMT</pubDate>
     <category>zk</category>
     <description>حذّرت مؤسسة إيثيريوم من أن منحنى BN254 لم يبقَ آمنًا الاعتماد عليه، حتى أمام مهاجمين بلا حواسيب كمومية، وهو المنحنى الذي تستخدمه أنظمة إثبات كثيرة على إيثيريوم، بحسب Bankless. الطبقة الأساسية لإيثيريوم وأرصدة ETH والرموز العادية ليست في خطر مباشر، لكن العقود غير القابلة للترقية كانت المشكلة، ونصحت المؤسسة بسحب تدريجي من أحد تلك التجمعات بمعدل سحب واحد لكل إيداع. — المصدر: Bankless (2026-12-07) https://www.bankless.com/read/news/zk-teams-scramble-after-ethereum-foundation-declares-bn254-insecure</description>
-  </item>
-  <item>
-    <title>سولانا: خطة لتأمين الأصول ضد الحوسبة الكمومية قبل ٣١ مارس ٢٠٢٧</title>
-    <link>https://qalabi.github.io/tabaqa/#/story/solana-pq-update</link>
-    <guid isPermaLink="false">tabaqa-solana-pq-update</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 GMT</pubDate>
-    <category>solana</category>
-    <description>قالت مؤسسة سولانا إن العمل جارٍ على تأمين الأصول على الشبكة الرئيسية ضد الحوسبة الكمومية بحلول ٣١ مارس ٢٠٢٧. Anza تشغّل مجموعة نماذج أولية على Agave كل توقيعاتها بعد-كمومية وتستمر عند ١٨ ألف معاملة في الثانية. Squads لديها تنفيذ توقيع Falcon-512 يعمل على الشبكة الرئيسية، وML-DSA موجود حاليًا في شبكة التطوير. — المصدر: Solana Foundation (2026-12-14) https://solana.com/news/post-quantum-update-december-14</description>
   </item>
   <item>
     <title>مطوّرو Bitcoin Core يعدون بمقترحات لمعالجة الكم قبل نهاية يناير ٢٠٢٧</title>
