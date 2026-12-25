@@ -156,6 +156,11 @@
   .srcbadge:hover span.nm{color:var(--accent)}
   .rt{font-size:12px; color:var(--muted); margin-inline-start:auto; white-space:nowrap}
   .share{border:1px solid var(--line); background:transparent; color:var(--muted); border-radius:8px; width:28px; height:28px; display:grid; place-items:center; cursor:pointer}
+  /* مساحة لمس ٤٤×٤٤ من غير ما الشكل يكبر */
+  .share{position:relative}
+  .share::after{content:"";position:absolute;left:50%;top:50%;width:44px;height:44px;transform:translate(-50%,-50%)}
+  .save{position:relative}
+  .save::after{content:"";position:absolute;left:50%;top:50%;width:44px;height:44px;transform:translate(-50%,-50%)}
   .share:hover{color:var(--accent); border-color:var(--accent)}
 
   /* weekly */
