@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tabaqa — web3 news with its sources</title>
+<meta name="description" content="Tabaqa: web3 news with original sources and visible dates. 34 stories a month, Arabic and English, with no ads, no recommendations and no price predictions.">
+<meta name="theme-color" content="#FBFAF7">
+<link rel="canonical" href="https://qalabi.github.io/tabaqa/">
+<link rel="alternate" type="application/rss+xml" title="Tabaqa — RSS" href="feed.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='5' y='6.5' width='30' height='7.5' rx='3.75' fill='%233B4FE0'/%3E%3Crect x='9.5' y='17' width='21' height='7.5' rx='3.75' fill='%233B4FE0' opacity='.72'/%3E%3Crect x='14' y='27.5' width='12' height='7.5' rx='3.75' fill='%230EA5A5'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tabaqa">
+<meta property="og:title" content="Tabaqa — web3 news with its sources">
+<meta property="og:description" content="34 stories a month, each with its original source and visible date. Arabic and English, with no ads, no recommendations and no price predictions.">
+<meta property="og:url" content="https://qalabi.github.io/tabaqa/">
+<meta property="og:image" content="https://qalabi.github.io/tabaqa/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tabaqa — web3 news with its sources">
+<meta name="twitter:description" content="34 stories a month, each with its original source and visible date.">
+<meta name="twitter:image" content="https://qalabi.github.io/tabaqa/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Tabaqa","alternateName":"Tabaqa","url":"https://qalabi.github.io/tabaqa/","inLanguage":["ar","en"],"description":"Web3 news with original sources and visible dates.","publisher":{"@type":"Organization","name":"Tabaqa","url":"https://qalabi.github.io/tabaqa/"}}
+</script>
+<style>
+  :root{
+    --bg:#FBFAF7; --bg-2:#F4F2EC; --card:#FFFFFF; --card-2:#FFFFFF;
+    --ink:#101627; --ink-2:#3A4457; --muted:#6B7488;
+    --line:#E6E2D8; --line-2:#EFECE4;
+    --accent:#3B4FE0; --accent-2:#0EA5A5; --accent-ink:#FFFFFF;
+    --chip-bg:#FFFFFF; --shadow:0 1px 2px rgba(16,22,39,.04), 0 18px 40px -28px rgba(16,22,39,.45);
+    --wash:radial-gradient(1100px 420px at 88% -10%, rgba(59,79,224,.10), transparent 62%), radial-gradient(900px 380px at 4% 0%, rgba(14,165,165,.10), transparent 60%);
+    --radius:18px;
+  }
+  html[data-theme="dark"]{
+    --bg:#0B0F1A; --bg-2:#0F1524; --card:#121A2B; --card-2:#141D30;
+    --ink:#EEF1F8; --ink-2:#BFC7D8; --muted:#8D97AC;
+    --line:#22304A; --line-2:#1A2437;
+    --accent:#7C8BFF; --accent-2:#3FD0C9; --accent-ink:#0B0F1A;
+    --chip-bg:#121A2B; --shadow:0 1px 2px rgba(0,0,0,.4), 0 22px 50px -30px rgba(0,0,0,.8);
+    --wash:radial-gradient(1100px 420px at 88% -10%, rgba(124,139,255,.14), transparent 62%), radial-gradient(900px 380px at 4% 0%, rgba(63,208,201,.10), transparent 60%);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:'IBM Plex Sans Arabic', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    font-size:15px; line-height:1.75; transition:background .2s, color .2s;
+  }
+  a{color:inherit}
+  .wrap{max-width:1180px; margin:0 auto; padding:0 24px}
+  .sr{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0)}
+
+  /* header */
+  .top{position:sticky; top:0; z-index:30; background:color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter:blur(12px); border-bottom:1px solid var(--line-2)}
+  .top-in{display:flex; align-items:center; gap:12px; height:70px}
+  .brand{display:flex; align-items:center; gap:10px; text-decoration:none; flex:0 0 auto}
+  .brand svg{display:block; width:32px; height:32px}
+  .brand-txt{display:flex; flex-direction:column; line-height:1.05}
+  .brand-ar{font-size:19px; font-weight:700; letter-spacing:-.2px}
+  .brand-la{font-size:10px; font-weight:600; letter-spacing:2.4px; color:var(--muted); text-transform:uppercase; margin-top:3px}
+  nav.main{display:flex; gap:18px; font-size:14px; color:var(--ink-2); margin-inline-start:18px}
+  nav.main a{text-decoration:none; padding:6px 2px; border-bottom:1px solid transparent}
+  nav.main a:hover,nav.main a[aria-current="page"]{border-bottom-color:var(--accent); color:var(--accent)}
+  .tools{display:flex; align-items:center; gap:8px; margin-inline-start:auto}
+  .search{position:relative; display:flex; align-items:center}
+  .search input{
+    width:240px; flex:0 0 auto; padding:9px 16px; border-radius:999px; border:1px solid var(--line);
+    background:var(--chip-bg); color:var(--ink); font:inherit; font-size:13.5px;
+  }
+  .search input:focus{outline:2px solid var(--accent); outline-offset:1px}
+  .search .ico{position:absolute; inset-inline-end:11px; color:var(--muted); pointer-events:none; display:flex}
+  .icon-btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:6px; height:36px; min-width:36px; padding:0 12px;
+    border-radius:999px; border:1px solid var(--line); background:var(--chip-bg); color:var(--ink); font:inherit; font-size:13px;
+    font-weight:600; cursor:pointer; transition:.15s;
+  }
+  .icon-btn:hover{border-color:var(--accent); color:var(--accent)}
+  .icon-btn[aria-pressed="true"]{background:var(--accent); border-color:var(--accent); color:var(--accent-ink)}
+
+  /* hero */
+  .hero{background:var(--wash); border-bottom:1px solid var(--line-2); padding:44px 0 30px}
+  .kicker{display:inline-flex; align-items:center; gap:8px; font-size:12.5px; font-weight:600; color:var(--accent); background:color-mix(in srgb, var(--accent) 9%, transparent); border:1px solid color-mix(in srgb, var(--accent) 18%, transparent); padding:6px 14px; border-radius:999px; margin-bottom:18px}
+  .kicker .dot{width:6px; height:6px; border-radius:50%; background:var(--accent-2)}
+  h1{font-size:52px; line-height:1.1; font-weight:700; letter-spacing:-1.2px; margin:0 0 14px; max-width:22ch}
+  .lede{font-size:17px; color:var(--ink-2); max-width:64ch; margin:0 0 20px}
+  .meta{display:flex; flex-wrap:wrap; gap:8px 20px; font-size:13px; color:var(--muted)}
+  .meta b{color:var(--ink); font-weight:600}
+
+  /* lead */
+  .lead-wrap{padding:34px 0 0}
+  .lead{
+    display:grid; grid-template-columns:1.35fr .65fr; gap:0; border:1px solid var(--line); border-radius:24px;
+    overflow:hidden; background:var(--card); box-shadow:var(--shadow);
+  }
+  .lead-main{padding:34px 34px 30px}
+  .lead-aside{border-inline-start:1px solid var(--line-2); padding:26px 24px; background:var(--bg-2); display:flex; flex-direction:column; gap:18px}
+  .lead h2{font-size:40px; line-height:1.18; letter-spacing:-1px; margin:12px 0 14px}
+  .lead p{font-size:16px; color:var(--ink-2); margin:0 0 18px}
+  .aside-item{display:block; text-decoration:none; padding-bottom:16px; border-bottom:1px solid var(--line-2)}
+  .aside-item:last-child{border-bottom:0; padding-bottom:0}
+  .aside-item h3{font-size:19px; line-height:1.4; margin:6px 0 6px; font-weight:600}
+  .aside-item:hover h3{color:var(--accent)}
+  .aside-item .tiny{font-size:12px; color:var(--muted)}
+
+  /* filters */
+  .bar{display:flex; align-items:center; gap:12px; flex-wrap:wrap; padding:30px 0 6px}
+  .chips{display:flex; gap:8px; flex-wrap:wrap}
+  .chip{border:1px solid var(--line); background:var(--chip-bg); color:var(--ink-2); font:inherit; font-size:13.5px; padding:7px 15px; border-radius:999px; cursor:pointer; transition:.15s}
+  .chip:hover{border-color:color-mix(in srgb, var(--accent) 50%, var(--line))}
+  .chip[aria-pressed="true"]{background:var(--ink); border-color:var(--ink); color:var(--bg)}
+  .count{font-size:13px; color:var(--muted); margin-inline-start:auto}
+
+  /* grid */
+  .grid{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:18px; padding:18px 0 10px}
+  .card{
+    background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:22px 22px 18px;
+    display:flex; flex-direction:column; box-shadow:var(--shadow); transition:transform .15s, border-color .15s;
+  }
+  .card:hover{transform:translateY(-2px); border-color:color-mix(in srgb, var(--accent) 35%, var(--line))}
+  .card-top{display:flex; align-items:center; gap:8px; margin-bottom:10px; flex-wrap:wrap}
+  .tag{font-size:11.5px; font-weight:600; border-radius:999px; padding:4px 11px; color:var(--accent); background:color-mix(in srgb, var(--accent) 9%, transparent)}
+  .tag[data-t="bitcoin"]{color:#B26A00; background:rgba(178,106,0,.12)}
+  html[data-theme="dark"] .tag[data-t="bitcoin"]{color:#F0B45E; background:rgba(240,180,94,.14)}
+  .tag[data-t="solana"]{color:#7A3FD1; background:rgba(122,63,209,.12)}
+  html[data-theme="dark"] .tag[data-t="solana"]{color:#C4A6F5; background:rgba(196,166,245,.14)}
+  .tag[data-t="regulation"]{color:#0B7A6B; background:rgba(11,122,107,.12)}
+  html[data-theme="dark"] .tag[data-t="regulation"]{color:#6EE0CB; background:rgba(110,224,203,.13)}
+  .tag[data-t="privacy"],.tag[data-t="zk"]{color:#B0345F; background:rgba(176,52,95,.12)}
+  html[data-theme="dark"] .tag[data-t="zk"]{color:#F2A0BE; background:rgba(242,160,190,.13)}
+  .tag[data-t="security"]{color:#A63B1E; background:rgba(166,59,30,.12)}
+  html[data-theme="dark"] .tag[data-t="security"]{color:#FFA98C; background:rgba(255,169,140,.13)}
+  .tag[data-t="payments"]{color:#1E5AA8; background:rgba(30,90,168,.12)}
+  html[data-theme="dark"] .tag[data-t="payments"]{color:#93BDFF; background:rgba(147,189,255,.13)}
+  .tag[data-t="defi"]{color:#6B4E00; background:rgba(107,78,0,.12)}
+  html[data-theme="dark"] .tag[data-t="defi"]{color:#E6C766; background:rgba(230,199,102,.13)}
+  .date{font-size:12px; color:var(--muted); font-variant-numeric:tabular-nums}
+  .card h3{font-size:30px; line-height:1.28; letter-spacing:-.5px; font-weight:600; margin:4px 0 10px}
+  .card h3 a{text-decoration:none}
+  .card h3 a:hover{color:var(--accent)}
+  .card p{margin:0 0 14px; color:var(--ink-2); font-size:15px; line-height:1.8}
+  .card-foot{margin-top:auto; display:flex; align-items:center; gap:10px; padding-top:12px; border-top:1px solid var(--line-2)}
+  .srcbadge{display:flex; align-items:center; gap:8px; text-decoration:none; min-width:0}
+  .mono{
+    width:26px; height:26px; border-radius:8px; display:grid; place-items:center; flex:0 0 auto;
+    font-size:11px; font-weight:700; letter-spacing:-.3px; color:#fff; background:var(--accent);
+  }
+  .srcbadge span.nm{font-size:12.5px; font-weight:600; color:var(--ink-2); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .srcbadge:hover span.nm{color:var(--accent)}
+  .rt{font-size:12px; color:var(--muted); margin-inline-start:auto; white-space:nowrap}
+  .share{border:1px solid var(--line); background:transparent; color:var(--muted); border-radius:8px; width:28px; height:28px; display:grid; place-items:center; cursor:pointer}
+  .share:hover{color:var(--accent); border-color:var(--accent)}
+
+  /* weekly */
+  section.block{padding:52px 0}
+  .block h2{font-size:40px; line-height:1.2; letter-spacing:-.9px; margin:0 0 8px}
+  .block .sub{color:var(--ink-2); max-width:66ch; margin:0 0 24px}
+  .weekly{background:var(--card); border:1px solid var(--line); border-radius:22px; padding:34px; box-shadow:var(--shadow)}
+  .weekly .tagline{font-size:12.5px; font-weight:600; color:var(--accent-2); letter-spacing:.4px; margin-bottom:10px}
+  .weekly h3{font-size:30px; line-height:1.3; margin:0 0 16px; letter-spacing:-.5px}
+  .weekly p{font-size:16px; line-height:1.9; color:var(--ink-2); margin:0 0 14px; max-width:74ch}
+  .weekly .sign{font-size:13px; color:var(--muted); margin-top:18px; padding-top:16px; border-top:1px solid var(--line-2)}
+
+  .rules{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:16px}
+  .rule{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px 22px}
+  .rule .n{font-size:12px; font-weight:700; letter-spacing:1px; color:var(--accent-2); margin-bottom:8px}
+  .rule strong{display:block; font-size:15px; margin-bottom:4px}
+  .rule span{font-size:14px; color:var(--muted); line-height:1.7}
+
+  .news-panel{background:linear-gradient(160deg,#101627,#1B2540); color:#F3F4F8; border-radius:22px; padding:36px; display:grid; grid-template-columns:1.1fr .9fr; gap:30px; align-items:center}
+  html[data-theme="dark"] .news-panel{background:linear-gradient(160deg,#151E33,#1E2A47)}
+  .news-panel h2{color:#fff; margin:0 0 10px}
+  .news-panel p{color:#B9C0D2; margin:0; font-size:15px}
+  .news-form{display:flex; gap:10px; flex-wrap:wrap}
+  .news-form input{flex:1 1 200px; min-width:0; padding:13px 16px; border-radius:12px; border:1px solid #33405F; background:#0C1220; color:#fff; font:inherit; font-size:14px}
+  .news-form input::placeholder{color:#7A85A0}
+  .news-form button{padding:13px 22px; border-radius:12px; border:0; background:var(--accent); color:var(--accent-ink); font:inherit; font-size:14px; font-weight:600; cursor:pointer}
+  .news-note{margin-top:12px; font-size:13px; color:#8E99B4; min-height:20px}
+  .news-note.on{color:#7EE0D2}
+
+  /* story view */
+  .story{padding:34px 0 10px; max-width:820px}
+  .story h1{font-size:44px; max-width:none; margin-bottom:16px}
+  .story .body{font-size:17px; line-height:1.95; color:var(--ink-2); margin:22px 0 26px}
+  .story .cta{display:inline-flex; align-items:center; gap:8px; background:var(--accent); color:var(--accent-ink); text-decoration:none; font-weight:600; font-size:14px; padding:12px 20px; border-radius:12px}
+  .story .cta:hover{filter:brightness(1.06)}
+  .related{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin-top:34px}
+  .back{display:inline-flex; align-items:center; gap:6px; font-size:13.5px; color:var(--muted); text-decoration:none; margin-bottom:14px}
+  .back:hover{color:var(--accent)}
+
+  footer{border-top:1px solid var(--line-2); padding:32px 0 44px; color:var(--muted); font-size:13px; margin-top:20px}
+  .foot-in{display:flex; gap:18px; justify-content:space-between; align-items:flex-start; flex-wrap:wrap}
+  .foot-brand{display:flex; align-items:center; gap:10px; color:var(--ink); font-weight:600; font-size:15px}
+  .foot-brand svg{width:24px; height:24px}
+  .foot-note{max-width:56ch; line-height:1.8}
+  .foot-links{display:flex; gap:14px; flex-wrap:wrap; margin-top:18px; padding-top:16px; border-top:1px solid var(--line-2); width:100%}
+  .foot-links a{color:var(--ink-2); text-decoration:none}
+  .foot-links a:hover{color:var(--accent)}
+  .toast{
+    position:fixed; inset-inline:0; bottom:24px; margin:0 auto; width:max-content; max-width:90vw;
+    background:var(--ink); color:var(--bg); padding:10px 18px; border-radius:999px; font-size:13.5px;
+    opacity:0; transform:translateY(10px); transition:.2s; pointer-events:none; z-index:50;
+  }
+  .toast.on{opacity:1; transform:translateY(0)}
+  .empty{padding:40px 0; color:var(--muted)}
+
+
+  /* account layer */
+  .acct{max-width:820px; margin:34px auto 60px}
+  .acct-box{background:var(--card); border:1px solid var(--line); border-radius:18px; padding:24px; box-shadow:var(--shadow)}
+  .kv{display:flex; align-items:center; gap:10px; padding:10px 0; border-bottom:1px solid var(--line-2); font-size:14px}
+  .kv:last-child{border-bottom:0}
+  .kv > span:first-child{color:var(--muted); min-width:110px}
+  .addr{font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:13px; background:var(--bg-2); padding:4px 8px; border-radius:8px; word-break:break-all; color:var(--ink)}
+  .warn{border:1px solid #E7B9A6; background:#FDF3EE; color:#7A2E12; border-radius:14px; padding:16px 18px; margin-bottom:20px}
+  html[data-theme="dark"] .warn{border-color:#7A3A22; background:#2A1710; color:#FFC9AE}
+  .warn strong{display:block; margin-bottom:4px; font-size:14px}
+  .warn p{margin:0; font-size:14px; line-height:1.75}
+  .plain{margin:0 0 22px; padding-inline-start:20px; color:var(--ink-2); font-size:14.5px; line-height:1.9}
+  .btnrow{display:flex; gap:10px; flex-wrap:wrap; align-items:center}
+  .cta{display:inline-flex; align-items:center; gap:8px; background:var(--accent); color:var(--accent-ink); text-decoration:none; font-weight:600; font-size:14px; padding:12px 20px; border-radius:12px; border:0; cursor:pointer; font-family:inherit}
+  .cta:disabled{opacity:.55; cursor:not-allowed}
+  .ghost{display:inline-flex; align-items:center; gap:8px; background:transparent; color:var(--ink); border:1px solid var(--line); text-decoration:none; font-weight:600; font-size:14px; padding:11px 18px; border-radius:12px; cursor:pointer; font-family:inherit}
+  .ghost:hover{border-color:var(--accent); color:var(--accent)}
+  .ghost.sm{padding:4px 10px; font-size:12px; border-radius:8px}
+  .wordgrid{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px; margin:18px 0}
+  .wordgrid .w{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:9px 10px; font-family:ui-monospace,Menlo,monospace; font-size:14px; display:flex; gap:8px; align-items:center}
+  .wordgrid .w span{color:var(--muted); font-size:11px; min-width:14px}
+  .check{display:flex; gap:10px; align-items:flex-start; font-size:14px; color:var(--ink-2); margin:16px 0; line-height:1.7}
+  .check input{margin-top:4px}
+  .field{display:flex; flex-direction:column; gap:6px; flex:1 1 160px}
+  .field span{font-size:13px; color:var(--muted)}
+  .field input,.field textarea{width:100%; padding:11px 13px; border-radius:10px; border:1px solid var(--line); background:var(--chip-bg); color:var(--ink); font:inherit; font-size:14px}
+  .err{color:#B3261E; font-size:13.5px; min-height:18px; margin:10px 0}
+  html[data-theme="dark"] .err{color:#FF9C93}
+  .ok{color:#0B7A6B; font-weight:600}
+  html[data-theme="dark"] .ok{color:#6EE0CB}
+  .muted{color:var(--muted); font-size:13.5px; line-height:1.8}
+  .h3s{font-size:20px; margin:26px 0 10px}
+  .savedrow{display:flex; gap:10px; align-items:center; padding:12px 14px; border:1px solid var(--line); border-radius:12px; margin-bottom:8px; text-decoration:none; background:var(--card)}
+  .savedrow:hover{border-color:var(--accent)}
+  .savedrow strong{font-size:14px; font-weight:600; flex:1; min-width:0}
+  .savedrow .tiny{font-size:12px; color:var(--muted); white-space:nowrap}
+  .card .save{background:transparent; border:1px solid var(--line); color:var(--muted); border-radius:8px; width:28px; height:28px; display:grid; place-items:center; cursor:pointer}
+  .card .save:hover{color:var(--accent); border-color:var(--accent)}
+  .card .save[aria-pressed="true"]{background:var(--accent); border-color:var(--accent); color:var(--accent-ink)}
+  @media (max-width:640px){ .wordgrid{grid-template-columns:repeat(2,minmax(0,1fr))} .acct{margin-top:24px} }
+
+  @media (max-width:1000px){
+    .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .lead{grid-template-columns:1fr}
+    .lead-aside{border-inline-start:0; border-top:1px solid var(--line-2); flex-direction:row; flex-wrap:wrap}
+    .aside-item{flex:1 1 220px; border-bottom:0; padding-bottom:0}
+    .related{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media (min-width:821px){ #searchToggle{display:none} }
+  @media (max-width:820px){
+    nav.main{display:none}
+    #searchToggle{display:inline-flex}
+    .search{display:none}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 16px}
+    .top-in{height:62px; gap:8px}
+    .brand-la{display:none}
+    .hero{padding:30px 0 22px}
+    h1{font-size:32px; letter-spacing:-.6px}
+    .lede{font-size:15px}
+    .block h2{font-size:26px}
+    .lead-main{padding:22px}
+    .lead h2{font-size:26px}
+    .grid{grid-template-columns:1fr; gap:14px}
+    .card{padding:18px}
+    .card h3{font-size:22px}
+    .weekly{padding:22px}
+    .weekly h3{font-size:22px}
+    .weekly p{font-size:15px}
+    .rules{grid-template-columns:1fr}
+    .news-panel{grid-template-columns:1fr; padding:24px}
+    .story h1{font-size:28px}
+    .story .body{font-size:16px}
+    .related{grid-template-columns:1fr}
+    .search{display:none}
+    .search.open{display:flex; position:absolute; inset-inline:12px; top:66px; background:var(--bg); padding:8px; border-radius:14px; border:1px solid var(--line); z-index:40; width:auto}
+    .search.open input{width:100%}
+  }
+</style>
+<link rel="canonical" href="https://qalabi.github.io/tabaqa/index-en.html"><link rel="alternate" hreflang="ar" href="https://qalabi.github.io/tabaqa/"><link rel="alternate" hreflang="en" href="https://qalabi.github.io/tabaqa/index-en.html"><link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/tabaqa/"></head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#/" id="brandLink">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B4FE0"/><stop offset="1" stop-color="#0EA5A5"/></linearGradient></defs>
+        <rect x="5" y="6.5" width="30" height="7.5" rx="3.75" fill="url(#lg)"/>
+        <rect x="9.5" y="17" width="21" height="7.5" rx="3.75" fill="url(#lg)" opacity=".72"/>
+        <rect x="14" y="27.5" width="12" height="7.5" rx="3.75" fill="url(#lg)" opacity=".45"/>
+      </svg>
+      <span class="brand-txt">
+        <span class="brand-ar" data-ar="Tabaqa" data-en="Tabaqa">Tabaqa</span>
+        <span class="brand-la" data-ar="TABAQA" data-en="Tabaqa">TABAQA</span>
+      </span>
+    </a>
+    <nav class="main" aria-label="Sections">
+      <a href="#/" data-nav="home" data-ar="Latest news" data-en="Latest">Latest news</a>
+      <a href="#/topics" data-nav="topics" data-ar="Topics" data-en="Topics">Topics</a>
+      <a href="#/weekly" data-nav="weekly" data-ar="Weekly newsletter" data-en="Weekly">Weekly newsletter</a>
+      <a href="#/about" data-nav="about" data-ar="Rules" data-en="Rules">Rules</a>
+    </nav>
+    <div class="tools">
+      <button class="icon-btn" id="searchToggle" type="button" aria-label="Search" aria-pressed="false">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+      <div class="search" id="searchBox">
+        <input id="q" type="search" autocomplete="off" placeholder="Search the news" aria-label="Search stories">
+      </div>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Dark mode" aria-pressed="false">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+      </button>
+      <button class="icon-btn" id="acctBtn" type="button" data-ar="My account" data-en="Account">My account</button>
+      <button class="icon-btn" id="langBtn" type="button" aria-label="Switch language">English</button>
+    </div>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-in">
+      <div class="foot-brand">
+        <svg viewBox="0 0 40 40" aria-hidden="true">
+          <rect x="5" y="6.5" width="30" height="7.5" rx="3.75" fill="#3B4FE0"/>
+          <rect x="9.5" y="17" width="21" height="7.5" rx="3.75" fill="#3B4FE0" opacity=".72"/>
+          <rect x="14" y="27.5" width="12" height="7.5" rx="3.75" fill="#0EA5A5" opacity=".9"/>
+        </svg>
+        <span data-ar="Tabaqa" data-en="Tabaqa">Tabaqa</span>
+      </div>
+      <div class="foot-note" data-ar="An independent web3 news page. No account, no tracking, no ads and no contact details. Every story is summarised in our own words and its original source opens from the link."
+        data-en="An independent Web3 news page. No account, no tracking, no ads, no contact details. Every summary is in our own words and its original source is open at the link.">An independent web3 news page. No account, no tracking, no ads and no contact details. Every story is summarised in our own words and its original source opens from the link.</div>
+    </div>
+    <div class="foot-links">
+      <a href="feed.xml" data-ar="RSS" data-en="RSS">RSS</a>
+      <a href="#/about" data-ar="Publishing rules" data-en="Editorial rules">Publishing rules</a>
+      <a href="#/topics" data-ar="All topics" data-en="All topics">All topics</a>
+      <span data-ar="Sources in this batch: CoinDesk · The Block · Cointelegraph · Decrypt · Bankless · Bitcoin Optech · Reuters · Banca d'Italia · Solana Foundation · The Defiant · crypto.news · news.bitcoin.com · Crypto Times · Lido Blog"
+            data-en="Sources this edition: CoinDesk · The Block · Cointelegraph · Decrypt · Bankless · Bitcoin Optech · Reuters · Banca d'Italia · Solana Foundation · The Defiant · crypto.news · news.bitcoin.com · Crypto Times · Lido Blog">Sources in this batch: CoinDesk · The Block · Cointelegraph · Decrypt · Bankless · Bitcoin Optech · Reuters · Banca d'Italia · Solana Foundation · The Defiant · crypto.news · news.bitcoin.com · Crypto Times · Lido Blog</span>
+    </div>
+  </div>
+
+<div id="masar-mail" style="max-width:1100px;margin:26px auto 10px;padding:0 16px"></div>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="data.js?v=3"></script>
+<script src="words.js?v=4"></script>
+<script src="account.js?v=4"></script>
+<script src="acct-views.js?v=4"></script>
+<script src="app.js?v=4"></script>
+<script src="https://qalabi.github.io/masar-mail.js?v=3" defer></script>
+</body>
+</html>
