@@ -16,6 +16,7 @@
 
   let lang = 'ar', theme = 'light', topic = 'all', q = '';
   try { const s = localStorage.getItem('tabaqa-lang'); if (s === 'en' || s === 'ar') lang = s; } catch (e) {}
+  if (lang === 'ar') { try { const d = document.documentElement.getAttribute('lang'); if (d === 'en') lang = 'en'; } catch (e) {} }
   try { const t = localStorage.getItem('tabaqa-theme'); if (t === 'dark' || t === 'light') theme = t; } catch (e) {}
   if (!localStorage.getItem('tabaqa-theme') && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) theme = 'dark';
 
