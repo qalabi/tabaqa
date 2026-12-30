@@ -1,0 +1,177 @@
+{
+  "note": "مسودة نشرة ١٩–٣٠/١٢/٢٠٢٦ — كل خبر اتفتح بنفسي ورجع ٢٠٠ والعنوان مطابق والتاريخ ظاهر. لسه ما اتحطّتش في data.js.",
+  "updated": "2026-12-30",
+  "window": { "from": "2026-11-16", "to": "2026-12-30" },
+  "stories": [
+    {
+      "s": "coinbase-87m-exploit",
+      "t": "security",
+      "d": "2026-12-30",
+      "src": "Cointelegraph",
+      "u": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit",
+      "ar": [
+        "«كوين بيس» تؤكد خسارة ٨٧.٥ مليون دولار من ثغرة يوم الكريسماس",
+        "قالت المنصة إنها كشفت الإيداعات المزوّرة في أقل من ثماني دقائق، وإنها أضافت ضابطًا آليًا يوقف معالجة شبكة سولانا عند تكرار النمط. الرقم المؤكد للخسارة ٨٧.٥ مليون دولار."
+      ],
+      "en": [
+        "Coinbase confirms an $87.5M loss from a Christmas Day exploit",
+        "The exchange says it detected the fraudulent deposits in under eight minutes and has added an automated safeguard that halts Solana processing when the pattern repeats. The confirmed loss is $87.5 million."
+      ]
+    },
+    {
+      "s": "21shares-closes-nine-etfs",
+      "t": "markets",
+      "d": "2026-12-30",
+      "src": "CoinDesk",
+      "u": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
+      "ar": [
+        "«٢١ شيرز» تغلق تسعة صناديق أمريكية منها إيثر وسولانا ودوجكوين",
+        "الشركة هتسيّل صناديق الإيثر والسولانا والدوجكوين العاملة بالستيكينج بعد أسبوع من سحب ستة صناديق تانية. الصناديق التسعة كانت مجتمعة أقل من ٢٩ مليون دولار، مقابل أكثر من مليار دولار في صندوق البيتكوين بتاعها."
+      ],
+      "en": [
+        "21Shares closes nine US funds including ether, solana and dogecoin",
+        "The issuer will liquidate its ether staking, solana staking and dogecoin funds a week after pulling six others. The nine held just under $29 million combined, against more than $1 billion in its bitcoin fund."
+      ]
+    },
+    {
+      "s": "zcash-hinoki",
+      "t": "bitcoin",
+      "d": "2026-12-29",
+      "src": "CoinDesk",
+      "u": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
+      "ar": [
+        "«زد كاش» تعرض ترقية «هينوكي» لحماية المدفوعات الخاصة من الحواسيب الكمومية",
+        "المطورون بيستهدفوا يناير لنقل النظام إلى Ironwood اللي بيحتفظ بحوالي ٤ مليون ZEC، وقالوا إن الترقية كمان بتساعد المحافظ تجهّز المدفوعات الخاصة أسرع."
+      ],
+      "en": [
+        "Zcash unveils the 'Hinoki' upgrade to protect private payments from quantum computers",
+        "Developers are targeting January to bring the system to Ironwood, which holds about 4 million ZEC, and say it also helps wallets prepare private payments faster."
+      ]
+    },
+    {
+      "s": "ethereum-eight-clients",
+      "t": "ethereum",
+      "d": "2026-12-28",
+      "src": "crypto.news",
+      "u": "https://crypto.news/ethereum-glamsterdam-upgrade-quantum-security-2027/",
+      "ar": [
+        "مطورو إيثيريوم يطلقون ثمانية تحديثات للعملاء قبل ترقية ٢٦ يناير",
+        "الإصدارات الثمانية جهّزت العملاء لترقية Glamsterdam المقررة ٢٦ يناير، وهي الترقية اللي بيتبني عليها جزء من خطة إيثيريوم لما بعد الكم."
+      ],
+      "en": [
+        "Ethereum developers release eight client updates ahead of the January 26 upgrade",
+        "The eight releases prepare clients for the Glamsterdam upgrade scheduled for January 26, the upgrade that carries part of Ethereum's post-quantum plan."
+      ]
+    },
+    {
+      "s": "bitcoin-etf-282m",
+      "t": "markets",
+      "d": "2026-12-27",
+      "src": "The Block",
+      "u": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+      "ar": [
+        "صناديق البيتكوين المتداولة تدخل ٢٨٢ مليون دولار في جلسة ليلة الكريسماس، وصندوق «زد كاش» يتصدّر",
+        "التدفقات الداخلة لصناديق البيتكوين رجعت للزيادة في جلسة ٢٤ ديسمبر بعد موجة خروج، وصندوق «زد كاش» كان الأعلى نسبيًا في الجلسة."
+      ],
+      "en": [
+        "Bitcoin ETFs take in $282 million in the Christmas Eve session, with the Zcash fund leading",
+        "Inflows into bitcoin funds turned positive in the December 24 session after a run of outflows, and the Zcash fund posted the strongest session."
+      ]
+    },
+    {
+      "s": "solana-changelog-1224",
+      "t": "solana",
+      "d": "2026-12-24",
+      "src": "Solana Foundation",
+      "u": "https://solana.com/news/solana-changelog-december-24-2026",
+      "ar": [
+        "سولانا: إصدارات تجريبية توقّع معاملات v2، وقبول مقترح مفاتيح ML-DSA-44 للتصويت",
+        "أسبوع سولانا الهندسي: إصدارات تجريبية من Web3.js وSolana Kit بتوقّع معاملات v2، ومقترح استخدام مفاتيح ML-DSA-44 العامة للتصويت اتقبل، بجانب شغل على الخصوصية."
+      ],
+      "en": [
+        "Solana: experimental releases sign v2 transactions, and ML-DSA-44 voting keys are accepted",
+        "Solana's engineering week: experimental Web3.js and Solana Kit releases can sign v2 transactions, the proposal to use ML-DSA-44 public keys for voting was accepted, alongside privacy work."
+      ]
+    },
+    {
+      "s": "geth-glamsterdam",
+      "t": "ethereum",
+      "d": "2026-12-23",
+      "src": "The Defiant",
+      "u": "https://thedefiant.io/news/blockchains/geth-ships-mainnet-support-for-ethereum-s-glamsterdam",
+      "ar": [
+        "«جيث» يدعم Glamsterdam على الشبكة الرئيسية في الإصدار 1.17.12",
+        "الإصدار 1.17.12 بيغطي الجانب التنفيذي من ترقية ٢٦ يناير، يعني أكبر عميل لإيثيريوم بقى جاهز للترقية على الشبكة الرئيسية."
+      ],
+      "en": [
+        "Geth ships mainnet support for Ethereum's Glamsterdam in version 1.17.12",
+        "Version 1.17.12 covers the execution side of the January 26 upgrade, which means Ethereum's largest client is ready for the upgrade on mainnet."
+      ]
+    },
+    {
+      "s": "eclipse-wind-down",
+      "t": "ethereum",
+      "d": "2026-12-22",
+      "src": "Cointelegraph",
+      "u": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch",
+      "ar": [
+        "«إكليبس» تعلن إغلاق شبكة الطبقة الثانية بعد سنتين من الإطلاق",
+        "المستخدمون عندهم لحد ١٥ فبراير يسحبوا إيثر عبر الجسر، والشبكة نفسها بتتقفل ٣١ مارس."
+      ],
+      "en": [
+        "Eclipse announces it is winding down its layer-2 network two years after launch",
+        "Users have until February 15 to withdraw ETH through the bridge, and the network shuts down on March 31."
+      ]
+    },
+    {
+      "s": "eth-post-quantum-alliance",
+      "t": "ethereum",
+      "d": "2026-12-22",
+      "src": "Bitcoin.com News",
+      "u": "https://news.bitcoin.com/crypto-news/bitmine-coinbase-banking-giant-bny-form-ethereum-post-quantum-alliance/",
+      "ar": [
+        "«بيتمين» و«كوين بيس» و«BNY» يشكّلون تحالف إيثيريوم لما بعد الكم",
+        "التحالف بيضم شركة تعدين وبنكًا تقليديًا ومنصة تداول، والهدف تنسيق الانتقال لتوقيعات مقاومة للحواسيب الكمومية على إيثيريوم."
+      ],
+      "en": [
+        "Bitmine, Coinbase and banking giant BNY form an Ethereum post-quantum alliance",
+        "The alliance brings together a mining company, a traditional bank and an exchange, to coordinate the move to signatures resistant to quantum computers on Ethereum."
+      ]
+    },
+    {
+      "s": "canton-post-quantum",
+      "t": "enterprise",
+      "d": "2026-12-19",
+      "src": "The Block",
+      "u": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+      "ar": [
+        "شبكة «كانتون» تفعّل توقيعات ما بعد الكم بعد ١١ يومًا من تسريع الطرح",
+        "الشبكة الموجّهة للمؤسسات فعّلت التوقيعات الجديدة على الشبكة بعد أحد عشر يومًا من قرار تسريع النشر."
+      ],
+      "en": [
+        "Canton Network activates post-quantum signatures 11 days after fast-tracking the rollout",
+        "The enterprise-focused network turned on the new signatures on its network eleven days after deciding to speed up the deployment."
+      ]
+    }
+  ],
+  "weekly": {
+    "ar": {
+      "title": "أسبوع ما بعد الكم: أربع شبكات تتحرك في نفس الأسبوع",
+      "paras": [
+        "الموضوع اللي حكم الأسبوع هو الاستعداد للحواسيب الكمومية، لكن المرة دي مش كلام: شبكة «كانتون» فعّلت توقيعات ما بعد الكم على شبكتها في ١٩ ديسمبر، و«بيتمين» و«كوين بيس» وبنك «BNY» شكّلوا تحالفًا لإيثيريوم في ٢٢، و«زد كاش» عرضت ترقية «هينوكي» في ٢٩ وناوية تنقلها لـIronwood في يناير، وسولانا قبلت مقترح مفاتيح ML-DSA-44 للتصويت في تقريرها الأسبوعي ٢٤.",
+        "وفي نفس الوقت، إيثيريوم بتمشي على جدولها: ثمانية تحديثات عملاء في ٢٨، و«جيث» دعم Glamsterdam على الشبكة الرئيسية في ٢٣، والترقية نفسها ٢٦ يناير.",
+        "الأسبوع فيه كمان تصفية في السوق: «إكليبس» قررت تقفل شبكة الطبقة الثانية (سحب لحد ١٥ فبراير، إغلاق ٣١ مارس)، و«٢١ شيرز» هتغلق تسعة صناديق أمريكية قيمتهم مجتمعة أقل من ٢٩ مليون دولار مقابل أكثر من مليار في صندوق البيتكوين.",
+        "وأهم حادثة تشغيلية: «كوين بيس» أكدت خسارة ٨٧.٥ مليون دولار من ثغرة يوم الكريسماس، وقالت إنها كشفتها في أقل من ثماني دقائق وضافت ضابطًا آليًا يوقف معالجة سولانا عند تكرار النمط."
+      ]
+    },
+    "en": {
+      "title": "The post-quantum week: four networks move at once",
+      "paras": [
+        "The week belonged to quantum readiness, and this time it was shipping rather than talk: Canton Network activated post-quantum signatures on December 19, Bitmine, Coinbase and BNY formed an Ethereum alliance on the 22nd, Zcash unveiled the Hinoki upgrade on the 29th with Ironwood targeted for January, and Solana accepted ML-DSA-44 public keys for voting in its December 24 changelog.",
+        "Ethereum stayed on schedule: eight client updates on the 28th, Geth mainnet support for Glamsterdam on the 23rd, and the upgrade itself on January 26.",
+        "The week also brought consolidation: Eclipse is winding down its layer-2 (withdrawals until February 15, shutdown March 31), and 21Shares will close nine US funds worth just under $29 million combined against more than $1 billion in its bitcoin fund.",
+        "The operational story was Coinbase confirming an $87.5 million loss from a Christmas Day exploit, which it says it detected in under eight minutes, adding an automated safeguard that halts Solana processing when the pattern repeats."
+      ]
+    }
+  }
+}

@@ -6,7 +6,87 @@
   <atom:link href="https://qalabi.github.io/tabaqa/feed.xml" rel="self" type="application/rss+xml" />
   <description>Web3 news with original sources and visible dates. No recommendations, no price forecasts.</description>
   <language>ar</language>
-  <lastBuildDate>Fri, 18 Dec 2026 09:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 09:00:00 GMT</lastBuildDate>
+  <item>
+    <title>«كوين بيس» تؤكد خسارة ٨٧.٥ مليون دولار من ثغرة يوم الكريسماس</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/coinbase-87m-exploit</link>
+    <guid isPermaLink="false">tabaqa-coinbase-87m-exploit</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 GMT</pubDate>
+    <category>security</category>
+    <description>قالت المنصة إنها كشفت الإيداعات المزوّرة في أقل من ثماني دقائق، وإنها أضافت ضابطًا آليًا يوقف معالجة شبكة سولانا عند تكرار النمط. الرقم المؤكد للخسارة ٨٧.٥ مليون دولار. — المصدر: Cointelegraph (2026-12-30) https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit</description>
+  </item>
+  <item>
+    <title>«٢١ شيرز» تغلق تسعة صناديق أمريكية منها إيثر وسولانا ودوجكوين</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/21shares-closes-nine-etfs</link>
+    <guid isPermaLink="false">tabaqa-21shares-closes-nine-etfs</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 GMT</pubDate>
+    <category>markets</category>
+    <description>الشركة هتسيّل صناديق الإيثر والسولانا والدوجكوين العاملة بالستيكينج بعد أسبوع من سحب ستة صناديق تانية. الصناديق التسعة كانت مجتمعة أقل من ٢٩ مليون دولار، مقابل أكثر من مليار دولار في صندوق البيتكوين بتاعها. — المصدر: CoinDesk (2026-12-30) https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup</description>
+  </item>
+  <item>
+    <title>«زد كاش» تعرض ترقية «هينوكي» لحماية المدفوعات الخاصة من الحواسيب الكمومية</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/zcash-hinoki</link>
+    <guid isPermaLink="false">tabaqa-zcash-hinoki</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+    <category>bitcoin</category>
+    <description>المطورون بيستهدفوا يناير لنقل النظام إلى Ironwood اللي بيحتفظ بحوالي ٤ مليون ZEC، وقالوا إن الترقية كمان بتساعد المحافظ تجهّز المدفوعات الخاصة أسرع. — المصدر: CoinDesk (2026-12-29) https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers</description>
+  </item>
+  <item>
+    <title>مطورو إيثيريوم يطلقون ثمانية تحديثات للعملاء قبل ترقية ٢٦ يناير</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/ethereum-eight-clients</link>
+    <guid isPermaLink="false">tabaqa-ethereum-eight-clients</guid>
+    <pubDate>Mon, 28 Dec 2026 09:00:00 GMT</pubDate>
+    <category>ethereum</category>
+    <description>الإصدارات الثمانية جهّزت العملاء لترقية Glamsterdam المقررة ٢٦ يناير، وهي الترقية اللي بيتبني عليها جزء من خطة إيثيريوم لما بعد الكم. — المصدر: crypto.news (2026-12-28) https://crypto.news/ethereum-glamsterdam-upgrade-quantum-security-2027/</description>
+  </item>
+  <item>
+    <title>صناديق البيتكوين المتداولة تدخل ٢٨٢ مليون دولار في جلسة ليلة الكريسماس، وصندوق «زد كاش» يتصدّر</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/bitcoin-etf-282m</link>
+    <guid isPermaLink="false">tabaqa-bitcoin-etf-282m</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 GMT</pubDate>
+    <category>markets</category>
+    <description>التدفقات الداخلة لصناديق البيتكوين رجعت للزيادة في جلسة ٢٤ ديسمبر بعد موجة خروج، وصندوق «زد كاش» كان الأعلى نسبيًا في الجلسة. — المصدر: The Block (2026-12-27) https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874</description>
+  </item>
+  <item>
+    <title>سولانا: إصدارات تجريبية توقّع معاملات v2، وقبول مقترح مفاتيح ML-DSA-44 للتصويت</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/solana-changelog-1224</link>
+    <guid isPermaLink="false">tabaqa-solana-changelog-1224</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 GMT</pubDate>
+    <category>solana</category>
+    <description>أسبوع سولانا الهندسي: إصدارات تجريبية من Web3.js وSolana Kit بتوقّع معاملات v2، ومقترح استخدام مفاتيح ML-DSA-44 العامة للتصويت اتقبل، بجانب شغل على الخصوصية. — المصدر: Solana Foundation (2026-12-24) https://solana.com/news/solana-changelog-december-24-2026</description>
+  </item>
+  <item>
+    <title>«جيث» يدعم Glamsterdam على الشبكة الرئيسية في الإصدار 1.17.12</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/geth-glamsterdam</link>
+    <guid isPermaLink="false">tabaqa-geth-glamsterdam</guid>
+    <pubDate>Wed, 23 Dec 2026 09:00:00 GMT</pubDate>
+    <category>ethereum</category>
+    <description>الإصدار 1.17.12 بيغطي الجانب التنفيذي من ترقية ٢٦ يناير، يعني أكبر عميل لإيثيريوم بقى جاهز للترقية على الشبكة الرئيسية. — المصدر: The Defiant (2026-12-23) https://thedefiant.io/news/blockchains/geth-ships-mainnet-support-for-ethereum-s-glamsterdam</description>
+  </item>
+  <item>
+    <title>«إكليبس» تعلن إغلاق شبكة الطبقة الثانية بعد سنتين من الإطلاق</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/eclipse-wind-down</link>
+    <guid isPermaLink="false">tabaqa-eclipse-wind-down</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 GMT</pubDate>
+    <category>ethereum</category>
+    <description>المستخدمون عندهم لحد ١٥ فبراير يسحبوا إيثر عبر الجسر، والشبكة نفسها بتتقفل ٣١ مارس. — المصدر: Cointelegraph (2026-12-22) https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch</description>
+  </item>
+  <item>
+    <title>«بيتمين» و«كوين بيس» و«BNY» يشكّلون تحالف إيثيريوم لما بعد الكم</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/eth-post-quantum-alliance</link>
+    <guid isPermaLink="false">tabaqa-eth-post-quantum-alliance</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 GMT</pubDate>
+    <category>ethereum</category>
+    <description>التحالف بيضم شركة تعدين وبنكًا تقليديًا ومنصة تداول، والهدف تنسيق الانتقال لتوقيعات مقاومة للحواسيب الكمومية على إيثيريوم. — المصدر: Bitcoin.com News (2026-12-22) https://news.bitcoin.com/crypto-news/bitmine-coinbase-banking-giant-bny-form-ethereum-post-quantum-alliance/</description>
+  </item>
+  <item>
+    <title>شبكة «كانتون» تفعّل توقيعات ما بعد الكم بعد ١١ يومًا من تسريع الطرح</title>
+    <link>https://qalabi.github.io/tabaqa/#/story/canton-post-quantum</link>
+    <guid isPermaLink="false">tabaqa-canton-post-quantum</guid>
+    <pubDate>Sat, 19 Dec 2026 09:00:00 GMT</pubDate>
+    <category>enterprise</category>
+    <description>الشبكة الموجّهة للمؤسسات فعّلت التوقيعات الجديدة على الشبكة بعد أحد عشر يومًا من قرار تسريع النشر. — المصدر: The Block (2026-12-19) https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221</description>
+  </item>
   <item>
     <title>«Waystone»: نوع مخرجات جديد في بيتكوين بتوقيعات مقاومة للكم</title>
     <link>https://qalabi.github.io/tabaqa/#/story/waystone-p2mr</link>

@@ -11,7 +11,7 @@ Every week, one batch. Nothing publishes unless every link checks out.
    the story does not go in.
 3. **Write** the summary in our own words: 2–4 sentences, facts only, no advice,
    no price talk, no promotion, no referral links, no personal data.
-4. **Update** `data.js`: new stories first, keep at most 45, refresh `updated`,
+4. **Update** `data.js`: new stories first, refresh `updated`,
    `window`, and the weekly editorial (`weekly.ar`, `weekly.en`).
 5. **Regenerate** `feed.xml` from `data.js` (34+ items, same order).
 6. **Publish** `data.js` + `feed.xml` through the GitHub contents API, bump the
@@ -19,6 +19,16 @@ Every week, one batch. Nothing publishes unless every link checks out.
    returns 200 and shows the new date.
 7. **Screenshot** the live page (desktop + mobile) and keep it with the batch.
 
+**الأرشيف ما بيتمسحش — النافذة بتتوسّع، والعدد بيكبر.** (قرار ٣٠/١٢/٢٠٢٦: «٤٥ كحد أقصى»
+كان تقديرًا إداريًا مش قاعدة، وقاعدة «ما تحذف أي حاجة» أقوى منه.)
+
 Rules that never change: original source open, date visible, no buy/sell advice,
 no price forecasts, no coin or platform promotion, no referral links, no user data,
 no images taken from other sites (all artwork is our own CSS/SVG).
+
+## ده شغل متكرر، مش مرة واحدة
+
+النشرة بتتحدّث **كل أسبوع**، ولو الصفحة عدّت أسبوعين من غير نشرة يبقى فيه خلل لازم يتقال
+لصاحب الموقع في نفس اليوم. آخر تحديث مكتوب في `data.js` (`updated`) هو الحكم، مش ذاكرة حد.
+المراجعة الأسبوعية: قارن `updated` بتاريخ النهاردة؛ لو الفرق أكبر من ٧ أيام، اشتغل على
+الأسبوع الناقص فورًا. (آخر مرة وقفت: ١٨/١٢/٢٠٢٦، والنشرة رجعت بعد ١٢ يوم.)
