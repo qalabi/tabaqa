@@ -128,7 +128,7 @@
     const skip = (window.__aside || []).concat([lead.s]);
     const list = STORIES.filter((s) => skip.indexOf(s.s) === -1).filter(match);
     return '<div class="wrap"><div class="grid" id="grid">' +
-      (list.length ? list.map(card).join('') : '<p class="empty">' + (ar() ? 'مفيش نتائج مطابقة. جرّب كلمة تانية أو «الكل».' : 'No matches. Try another word or “All”.') + '</p>') +
+      (list.length ? list.map(card).join('') : '<p class="empty">' + (ar() ? 'لا نتائج مطابقة. جرّب كلمة أخرى أو «الكل».' : 'No matches. Try another word or “All”.') + '</p>') +
       '</div></div>';
   }
 
@@ -146,7 +146,7 @@
   function newsletterBlock() {
     return '<section class="block" style="padding-top:0"><div class="wrap"><div class="news-panel">' +
       '<div><h2>' + (ar() ? 'نشرة طبقة' : 'The Tabaqa newsletter') + '</h2><p>' + (ar()
-        ? 'أسبوعيًا: الأخبار اللي فوق في رسالة واحدة، بنفس القواعد. الاشتراك لسه مش مفتوح.'
+        ? 'أسبوعيًا: الأخبار اللي فوق في رسالة واحدة، بنفس القواعد. الاشتراك غير مفتوح بعد.'
         : 'Weekly: the stories above in one message, under the same rules. Subscriptions are not open yet.') + '</p></div>' +
       '<div><form class="news-form" id="newsForm" novalidate>' +
         '<input type="email" id="newsEmail" autocomplete="off" placeholder="' + (ar() ? 'بريدك الإلكتروني' : 'Your email') + '" aria-label="Email">' +
@@ -157,7 +157,7 @@
 
   function rulesBlock() {
     const rules = ar() ? [
-      ['مفيش توصية', 'لا شراء ولا بيع ولا «فرصة». الصفحة تنقل ما حدث، والقرار قرار القارئ.'],
+      ['لا توصية', 'لا شراء ولا بيع ولا «فرصة». الصفحة تنقل ما حدث، والقرار قرار القارئ.'],
       ['مفيش أسعار متوقعة', 'لا توقعات أسعار، ولا ترويج لعملة أو منصة، ولا روابط إحالة.'],
       ['كل خبر بمصدره', 'لينك للأصل وتاريخ نشر ظاهر. لو المصدر ما افتحش أو التاريخ ما اتأكدش، الخبر ما ينشرش.']
     ] : [
@@ -225,10 +225,10 @@
 
   function viewAbout() {
     app.innerHTML = '<div class="hero"><div class="wrap"><div class="kicker"><span class="dot"></span>' + (ar() ? 'قواعد النشر' : 'Editorial rules') + '</div>' +
-      '<h1>' + (ar() ? 'القواعد مش شعار، هي شرط النشر.' : 'These rules are not a slogan. They are the condition for publishing.') + '</h1>' +
+      '<h1>' + (ar() ? 'القواعد ليست شعارًا، بل شرط النشر.' : 'These rules are not a slogan. They are the condition for publishing.') + '</h1>' +
       '<p class="lede">' + (ar() ? 'أي خبر ما ينطبقش عليه الشرط ما ينشرش، ولو كان مهم.' : 'A story that breaks them does not go up, however big it is.') + '</p></div></div>' +
       '<section class="block"><div class="wrap"><div class="rules">' + rulesBlock() + '</div>' +
-      '<div class="weekly" style="margin-top:24px"><h3 style="font-size:22px">' + (ar() ? 'إزاي بنختار الأخبار' : 'How we pick stories') + '</h3>' +
+      '<div class="weekly" style="margin-top:24px"><h3 style="font-size:22px">' + (ar() ? 'كيف نختار الأخبار' : 'How we pick stories') + '</h3>' +
       '<p>' + (ar()
         ? 'بنقرأ المصادر الأصلية كل أسبوع، ونختار الأخبار اللي فيها تغيير فعلي: ترقية شبكة، قاعدة جديدة، حادثة أمنية، إطلاق أداة أو معيار. بنستبعد أخبار الأسعار والتوقعات والتعليقات، وأي محتوى مدفوع أو «بيان صحفي».'
         : 'We read the original sources each week and pick stories that carry an actual change: a network upgrade, a new rule, a security incident, a shipped tool or standard. We leave out price stories, forecasts and commentary, and any paid or press-release content.') + '</p>' +
@@ -236,7 +236,7 @@
         ? 'قبل النشر، كل لينك بيتفتح ويتأكد إنه شغال وإن تاريخه مطابق. الملخص بنكتبه بكلماتنا، ومفيش نقل حرفي طويل من المصدر.'
         : 'Before publishing, every link is opened and checked for a working page and a matching date. Summaries are written in our words, with no long verbatim copying from the source.') + '</p>' +
       '<div class="sign">' + (ar()
-        ? 'الصفحة ما بتجمعش بيانات: مفيش حسابات، ولا تحليلات، ولا كوكيز تتبّع، ولا إعلانات. النشرة المكتوبة جزء من الصفحة، والاشتراك البريدي لسه مش مفتوح.'
+        ? 'الصفحة لا تجمع بيانات: لا حسابات، ولا تحليلات، ولا كوكيز تتبّع، ولا إعلانات. النشرة المكتوبة جزء من الصفحة، والاشتراك البريدي غير مفتوح بعد.'
         : 'The page collects no data: no accounts, no analytics, no tracking cookies, no ads. The written briefing is part of the page; email subscriptions are not open yet.') + '</div>' +
       '</div></div></section>';
     wire();
@@ -317,7 +317,7 @@
       e.preventDefault();
       const note = $('#newsNote');
       note.textContent = ar()
-        ? 'النشرة لسه مش مفتوحة. مفيش إيميلات بتتجمع ومفيش رسايل بتتبعت دلوقتي.'
+        ? 'النشرة غير مفتوحة بعد. لا إيميلات تُجمع ولا رسائل تُرسل الآن.'
         : 'The newsletter is not open yet. No emails are collected and nothing is sent for now.';
       note.classList.add('on');
     });
