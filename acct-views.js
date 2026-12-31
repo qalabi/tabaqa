@@ -98,7 +98,7 @@
       '<div class="acct-box">' +
         '<div class="kv"><span>' + T(ctx, 'معرّف القراءة', 'Reading profile ID') + '</span><code class="addr">' + esc(label(A().address())) + '</code>' +
           '<button class="ghost sm" id="copyAddr" type="button">' + T(ctx, 'نسخ', 'Copy') + '</button></div>' +
-        '<div class="kv"><span>' + T(ctx, 'اتفتح في', 'Created') + '</span><span>' + esc(A().createdAt().slice(0, 10)) + '</span></div>' +
+        '<div class="kv"><span>' + T(ctx, 'أُنشئ في', 'Created') + '</span><span>' + esc(A().createdAt().slice(0, 10)) + '</span></div>' +
       '</div>' +
       '<h3 class="h3s">' + T(ctx, 'المحفوظات', 'Saved stories') + '</h3>' + rows +
       '<h3 class="h3s">' + T(ctx, 'النشرة الأسبوعية', 'Weekly briefing') + '</h3>' +
@@ -138,7 +138,7 @@
     const params = new URLSearchParams(query || '');
     const p = params.get('p'), s = params.get('s');
     let view = '<div class="acct-box"><div class="kv"><span>' + T(ctx, 'معرّف القراءة', 'Reading profile ID') + '</span><code class="addr">' + esc(label(addr)) + '</code></div>' +
-      '<p class="muted">' + T(ctx, 'الملف مش متشارك. صاحب الحساب يقدر ينسخ لينك ملفه من صفحة حسابه، واللينك بيحتوي التوقيع.',
+      '<p class="muted">' + T(ctx, 'الملف غير متشارك. صاحب الحساب يقدر ينسخ لينك ملفه من صفحة حسابه، واللينك بيحتوي التوقيع.',
         'This profile is not shared. The account owner can copy a profile link from their account page, and the link carries the signature.') + '</p></div>';
     if (p && s) {
       try {
@@ -150,7 +150,7 @@
             return st ? '<a class="savedrow" href="#/story/' + st.s + '"><span class="tag" data-t="' + st.t + '">' + st.t + '</span><strong>' + esc(st[L(ctx)][0]) + '</strong><span class="tiny">' + esc(st.src) + '</span></a>' : '';
           }).join('');
           view = '<div class="acct-box"><div class="kv"><span>' + T(ctx, 'معرّف القراءة', 'Reading profile ID') + '</span><code class="addr">' + esc(label(addr)) + '</code></div>' +
-            '<div class="kv"><span>' + T(ctx, 'اتفتح في', 'Created') + '</span><span>' + esc((payload.c || '').slice(0, 10)) + '</span></div>' +
+            '<div class="kv"><span>' + T(ctx, 'أُنشئ في', 'Created') + '</span><span>' + esc((payload.c || '').slice(0, 10)) + '</span></div>' +
             '<div class="kv"><span>' + T(ctx, 'التحقق', 'Signature') + '</span><span class="ok">' + T(ctx, 'توقيع صحيح ✓', 'Verified ✓') + '</span></div>' +
             '<h3 class="h3s">' + T(ctx, 'المحفوظات المعلنة', 'Declared saved stories') + '</h3>' +
             (rows || '<p class="muted">' + T(ctx, 'لا محفوظات معلنة.', 'No declared saves.') + '</p>') +

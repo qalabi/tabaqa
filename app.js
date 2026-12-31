@@ -136,7 +136,7 @@
     const w = D.weekly[lang];
     return '<section class="block" id="weekly"><div class="wrap">' +
       '<h2>' + (ar() ? 'نشرة الأسبوع' : 'The week, edited') + '</h2>' +
-      '<p class="sub">' + (ar() ? 'قراءة تحريرية واحدة لما حدث، مكتوبة بكلماتنا ومربوطة بالأخبار اللي فوق.' : 'One edited read of what happened, written in our words and tied to the stories above.') + '</p>' +
+      '<p class="sub">' + (ar() ? 'قراءة تحريرية واحدة لما حدث، مكتوبة بكلماتنا ومربوطة بالأخبار أعلاه.' : 'One edited read of what happened, written in our words and tied to the stories above.') + '</p>' +
       '<div class="weekly"><div class="tagline">' + (ar() ? 'تحرير طبقة · ' : 'Tabaqa editorial · ') + fmtDate(D.window.to, true) + '</div>' +
       '<h3>' + esc(w.title) + '</h3>' + w.paras.map((p) => '<p>' + esc(p) + '</p>').join('') +
       '<div class="sign">' + (ar() ? 'النشرة المكتوبة تُنشر كل أسبوع بنفس القواعد: مصدر أصلي، تاريخ ظاهر، ولا توصية.' : 'This written briefing is published weekly under the same rules: original source, visible date, no recommendations.') + '</div>' +
@@ -146,7 +146,7 @@
   function newsletterBlock() {
     return '<section class="block" style="padding-top:0"><div class="wrap"><div class="news-panel">' +
       '<div><h2>' + (ar() ? 'نشرة طبقة' : 'The Tabaqa newsletter') + '</h2><p>' + (ar()
-        ? 'أسبوعيًا: الأخبار اللي فوق في رسالة واحدة، بنفس القواعد. الاشتراك غير مفتوح بعد.'
+        ? 'أسبوعيًا: الأخبار أعلاه في رسالة واحدة، بالقواعد نفسها. الاشتراك غير مفتوح بعد.'
         : 'Weekly: the stories above in one message, under the same rules. Subscriptions are not open yet.') + '</p></div>' +
       '<div><form class="news-form" id="newsForm" novalidate>' +
         '<input type="email" id="newsEmail" autocomplete="off" placeholder="' + (ar() ? 'بريدك الإلكتروني' : 'Your email') + '" aria-label="Email">' +
