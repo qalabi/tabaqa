@@ -158,7 +158,7 @@
   function rulesBlock() {
     const rules = ar() ? [
       ['لا توصية', 'لا شراء ولا بيع ولا «فرصة». الصفحة تنقل ما حدث، والقرار قرار القارئ.'],
-      ['مفيش أسعار متوقعة', 'لا توقعات أسعار، ولا ترويج لعملة أو منصة، ولا روابط إحالة.'],
+      ['لا توقعات أسعار', 'لا توقعات أسعار، ولا ترويج لعملة أو منصة، ولا روابط إحالة.'],
       ['كل خبر بمصدره', 'لينك للأصل وتاريخ نشر ظاهر. لو المصدر ما افتحش أو التاريخ ما اتأكدش، الخبر ما ينشرش.']
     ] : [
       ['No recommendations', 'No buy, no sell, no “opportunity”. The page reports what happened; the decision stays with the reader.'],
@@ -230,7 +230,7 @@
       '<section class="block"><div class="wrap"><div class="rules">' + rulesBlock() + '</div>' +
       '<div class="weekly" style="margin-top:24px"><h3 style="font-size:22px">' + (ar() ? 'كيف نختار الأخبار' : 'How we pick stories') + '</h3>' +
       '<p>' + (ar()
-        ? 'بنقرأ المصادر الأصلية كل أسبوع، ونختار الأخبار اللي فيها تغيير فعلي: ترقية شبكة، قاعدة جديدة، حادثة أمنية، إطلاق أداة أو معيار. بنستبعد أخبار الأسعار والتوقعات والتعليقات، وأي محتوى مدفوع أو «بيان صحفي».'
+        ? 'نقرأ المصادر الأصلية كل أسبوع، ونختار الأخبار التي فيها تغيير فعلي: ترقية شبكة، قاعدة جديدة، حادثة أمنية، إطلاق أداة أو معيار. ونستبعد أخبار الأسعار والتوقعات والتعليقات، وأي محتوى مدفوع أو «بيان صحفي».'
         : 'We read the original sources each week and pick stories that carry an actual change: a network upgrade, a new rule, a security incident, a shipped tool or standard. We leave out price stories, forecasts and commentary, and any paid or press-release content.') + '</p>' +
       '<p>' + (ar()
         ? 'قبل النشر، كل لينك بيتفتح ويتأكد إنه شغال وإن تاريخه مطابق. الملخص بنكتبه بكلماتنا، ومفيش نقل حرفي طويل من المصدر.'
